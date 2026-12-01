@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QCM TSTRI — Ministère de la Justice</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans:wght@300;400;600&display=swap');
+
+  :root {
+    --bg: #0a0c0f;
+    --surface: #111318;
+    --border: #1e2230;
+    --accent: #c8a84b;
+    --accent2: #3b82f6;
+    --correct: #22c55e;
+    --wrong: #ef4444;
+    --text: #e2e8f0;
+    --muted: #64748b;
+    --mono: 'IBM Plex Mono', monospace;
+    --sans: 'IBM Plex Sans', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100vh;
+    padding: 0;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--surface);
+    border-bottom: 2px solid var(--accent);
+    padding: 20px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+
+  .logo span { color: var(--muted); font-weight: 400; }
+
+  .score-bar {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 13px;
+  }
+
+  .stat { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .stat-val { font-size: 22px; font-weight: 700; line-height: 1; }
+  .stat-lbl { font-size: 9px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
+  .stat.correct .stat-val { color: var(--correct); }
+  .stat.wrong .stat-val { color: var(--wrong); }
+  .stat.total .stat-val { color: var(--accent); }
+  .stat.remain .stat-val { color: var(--accent2); }
+
+  /* PROGRESS */
+  .progress-wrap {
+    height: 3px;
+    background: var(--border);
+    position: sticky;
+    top: 81px;
+    z-index: 99;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transition: width 0.4s ease;
+  }
+
+  /* FILTER BAR */
+  .filter-bar {
+    display: flex;
+    gap: 8px;
+    padding: 16px 32px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .filter-lbl {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+
+  .filter-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 5px 14px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.15s;
+    text-transform: uppercase;
+    border-radius: 2px;
+  }
+
+  .filter-btn:hover, .filter-btn.active {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: rgba(200,168,75,0.08);
+  }
+
+  .reset-btn {
+    margin-left: auto;
+    background: rgba(239,68,68,0.1);
+    border: 1px solid rgba(239,68,68,0.4);
+    color: #ef4444;
+    padding: 5px 16px;
+    font-family: var(--mono);
+    font-size: 11px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: all 0.15s;
+  }
+  .reset-btn:hover { background: rgba(239,68,68,0.2); }
+
+  /* MAIN */
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* QUESTION CARD */
+  .q-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+
+  .q-card.answered-correct { border-color: rgba(34,197,94,0.4); }
+  .q-card.answered-wrong { border-color: rgba(239,68,68,0.35); }
+
+  .q-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .q-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    background: rgba(200,168,75,0.1);
+    border: 1px solid rgba(200,168,75,0.3);
+    padding: 3px 8px;
+    border-radius: 2px;
+    min-width: 40px;
+    text-align: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .q-domain {
+    font-family: var(--mono);
+    font-size: 9px;
+    color: var(--accent2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .q-text {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.55;
+    color: var(--text);
+  }
+
+  .q-body { padding: 16px 20px; display: flex; flex-direction: column; gap: 8px; }
+
+  /* CHOICE */
+  .choice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.15s;
+    background: transparent;
+    text-align: left;
+    width: 100%;
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .choice:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: rgba(200,168,75,0.06);
+  }
+
+  .choice-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    flex-shrink: 0;
+    width: 18px;
+    margin-top: 1px;
+  }
+
+  .choice.selected { border-color: var(--accent2); background: rgba(59,130,246,0.1); }
+  .choice.selected .choice-num { color: var(--accent2); }
+
+  .choice.correct-ans {
+    border-color: var(--correct);
+    background: rgba(34,197,94,0.1);
+  }
+  .choice.correct-ans .choice-num { color: var(--correct); }
+
+  .choice.wrong-ans {
+    border-color: var(--wrong);
+    background: rgba(239,68,68,0.1);
+  }
+  .choice.wrong-ans .choice-num { color: var(--wrong); }
+
+  .choice:disabled { cursor: default; }
+
+  .q-result {
+    display: none;
+    padding: 10px 20px 14px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-top: 1px solid var(--border);
+  }
+
+  .q-result.show { display: flex; align-items: center; gap: 8px; }
+  .q-result.ok { color: var(--correct); }
+  .q-result.ko { color: var(--wrong); }
+
+  /* DOMAIN BADGE */
+  .domain-osi { color: #a78bfa; }
+  .domain-ip { color: #34d399; }
+  .domain-proto { color: #60a5fa; }
+  .domain-equip { color: #fb923c; }
+  .domain-vlan { color: #f472b6; }
+
+  /* HIDDEN */
+  .q-card.hidden { display: none; }
+
+  /* RESULTS PANEL */
+  #results-panel {
+    display: none;
+    background: var(--surface);
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    padding: 32px;
+    text-align: center;
+    margin-top: 16px;
+  }
+
+  #results-panel h2 {
+    font-family: var(--mono);
+    font-size: 28px;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  #results-panel p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .big-score {
+    font-family: var(--mono);
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1;
+    margin: 16px 0;
+  }
+
+  @media(max-width:600px){
+    header { flex-direction: column; gap:12px; padding: 14px 16px; }
+    .filter-bar { padding: 12px 16px; }
+    main { padding: 16px 12px 60px; }
+    .q-header { padding: 14px 14px; }
+    .q-body { padding: 12px 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    TSTRI — QCM<br>
+    <span>Ministère de la Justice · 100 Questions</span>
+  </div>
+  <div class="score-bar">
+    <div class="stat total"><span class="stat-val" id="s-total">0</span><span class="stat-lbl">Répondus</span></div>
+    <div class="stat correct"><span class="stat-val" id="s-correct">0</span><span class="stat-lbl">Corrects</span></div>
+    <div class="stat wrong"><span class="stat-val" id="s-wrong">0</span><span class="stat-lbl">Faux</span></div>
+    <div class="stat remain"><span class="stat-val" id="s-score">—</span><span class="stat-lbl">Score</span></div>
+  </div>
+</header>
+
+<div class="progress-wrap"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+
+<div class="filter-bar">
+  <span class="filter-lbl">Filtre :</span>
+  <button class="filter-btn active" onclick="filterDomain('all',this)">Tous</button>
+  <button class="filter-btn" onclick="filterDomain('OSI',this)">OSI/TCP-IP</button>
+  <button class="filter-btn" onclick="filterDomain('IP',this)">Adressage IPv4</button>
+  <button class="filter-btn" onclick="filterDomain('PROTO',this)">Protocoles</button>
+  <button class="filter-btn" onclick="filterDomain('EQUIP',this)">Équipements</button>
+  <button class="filter-btn" onclick="filterDomain('VLAN',this)">VLAN/Routage</button>
+  <button class="reset-btn" onclick="resetAll()">Réinitialiser</button>
+</div>
+
+<main id="main-container">
+<!-- Questions injected by JS -->
+</main>
+
+<script>
+const questions = [
+  // ─── DOMAINE OSI / TCP-IP (20 questions) ───
+  {id:1, domain:'OSI', text:'Le modèle OSI est composé de :',
+   choices:['5 couches','6 couches','7 couches'],
+   answer:3},
+  {id:2, domain:'OSI', text:'La couche 3 du modèle OSI est responsable de :',
+   choices:['L\'adressage MAC','Le routage inter-réseaux','La gestion des sessions'],
+   answer:2},
+  {id:3, domain:'OSI', text:'Quelle couche OSI gère l\'adressage physique MAC ?',
+   choices:['Couche réseau','Couche transport','Couche liaison de données'],
+   answer:3},
+  {id:4, domain:'OSI', text:'La couche présentation du modèle OSI gère :',
+   choices:['L\'acheminement des paquets','Le chiffrement et le déchiffrement','La synchronisation des sessions'],
+   answer:2},
+  {id:5, domain:'OSI', text:'L\'unité de données de la couche liaison (PDU) est :',
+   choices:['Bit','Paquet','Trame'],
+   answer:3},
+  {id:6, domain:'OSI', text:'Le modèle TCP/IP contient :',
+   choices:['5 couches','6 couches','7 couches'],
+   answer:4},
+  {id:7, domain:'OSI', text:'Quelle est la première couche (la plus basse) du modèle TCP/IP ?',
+   choices:['Réseau','Application','Accès réseau'],
+   answer:3},
+  {id:8, domain:'OSI', text:'Quelle est la 4ème couche du modèle OSI ?',
+   choices:['Couche session','Couche réseau','Couche liaison de données'],
+   answer:4},
+  {id:9, domain:'OSI', text:'La sous-couche LLC de la couche liaison assure :',
+   choices:['L\'adressage physique MAC','L\'interface avec les couches supérieures','La détection des collisions'],
+   answer:2},
+  {id:10, domain:'OSI', text:'ADSL dépend de la couche OSI :',
+   choices:['Liaison de données','Réseau','Physique'],
+   answer:3},
+  {id:11, domain:'OSI', text:'Un CODEC dépend de la couche OSI :',
+   choices:['Liaison de données','Réseau','Présentation'],
+   answer:3},
+  {id:12, domain:'OSI', text:'La couche transport du modèle OSI se charge de :',
+   choices:['Livrer les messages de bout en bout','Acheminer les paquets par adresse réseau','Définir les procédures d\'accès au support'],
+   answer:1},
+  {id:13, domain:'OSI', text:'L\'encapsulation des données s\'effectue dans quel sens ?',
+   choices:['De la couche physique vers l\'application','De la couche application vers la couche physique','Dans les deux sens simultanément'],
+   answer:2},
+  {id:14, domain:'OSI', text:'Dans le modèle TCP/IP, les couches Session et Présentation sont fusionnées dans la couche :',
+   choices:['Transport','Internet','Application'],
+   answer:3},
+  {id:15, domain:'OSI', text:'L\'unité de données de la couche réseau est :',
+   choices:['Trame','Paquet','Segment'],
+   answer:2},
+  {id:16, domain:'OSI', text:'Quelle couche OSI est responsable de la transmission sans erreur des données sur le réseau local ?',
+   choices:['Couche physique','Couche liaison de données','Couche réseau'],
+   answer:2},
+  {id:17, domain:'OSI', text:'La couche couche du modèle TCP/IP qui correspond aux couches Session, Présentation et Application du modèle OSI est :',
+   choices:['Internet','Accès réseau','Application'],
+   answer:3},
+  {id:18, domain:'OSI', text:'Le modèle OSI utilise une approche :',
+   choices:['Horizontale','Verticale','Hybride'],
+   answer:4},
+  {id:19, domain:'OSI', text:'Quelle couche OSI est commune à tous les types de réseaux normalisés par l\'IEEE (sous-couche haute de la couche 2) ?',
+   choices:['Couche MAC','Couche LLC','Couche liaison'],
+   answer:2},
+  {id:20, domain:'OSI', text:'Dans quel ordre les données traversent-elles les couches OSI lors d\'un envoi ?',
+   choices:['Application → Transport → Réseau → Liaison → Physique','Application → Transport → Liaison → Physique → Réseau','Transport → Application → Réseau → Physique → Session'],
+   answer:1},
+
+  // ─── DOMAINE ADRESSAGE IPv4 (20 questions) ───
+  {id:21, domain:'IP', text:'L\'adresse IP 172.32.5.145 appartient à la classe :',
+   choices:['Classe A','Classe C','Classe B'],
+   answer:3},
+  {id:22, domain:'IP', text:'Quelle est l\'adresse de loopback standard ?',
+   choices:['192.168.0.1','10.0.0.1','127.0.0.1'],
+   answer:3},
+  {id:23, domain:'IP', text:'L\'adresse APIPA est attribuée lorsque :',
+   choices:['Le masque est incorrect','Le serveur DHCP est injoignable','La passerelle par défaut est absente'],
+   answer:2},
+  {id:24, domain:'IP', text:'La plage d\'adresses privées de classe A est :',
+   choices:['172.16.0.0 à 172.31.255.255','192.168.0.0 à 192.168.255.255','10.0.0.0 à 10.255.255.255'],
+   answer:3},
+  {id:25, domain:'IP', text:'La plage d\'adresses privées de classe B est :',
+   choices:['10.0.0.0 à 10.255.255.255','172.16.0.0 à 172.31.255.255','192.168.0.0 à 192.168.255.255'],
+   answer:2},
+  {id:26, domain:'IP', text:'Le masque correspondant à la notation CIDR /28 est :',
+   choices:['255.255.255.224','255.255.255.192','255.255.255.240'],
+   answer:3},
+  {id:27, domain:'IP', text:'Le masque /20 en notation décimale est :',
+   choices:['255.255.240.0','255.255.248.0','255.255.252.0'],
+   answer:1},
+  {id:28, domain:'IP', text:'Combien d\'hôtes utilisables offre un réseau /28 ?',
+   choices:['16','30','14'],
+   answer:3},
+  {id:29, domain:'IP', text:'Combien d\'hôtes utilisables offre un réseau /30 ?',
+   choices:['4','6','2'],
+   answer:3},
+  {id:30, domain:'IP', text:'Quelle est l\'adresse broadcast du réseau 10.0.1.0/15 ?',
+   choices:['10.0.254.255','10.0.255.255','10.1.255.255'],
+   answer:3},
+  {id:31, domain:'IP', text:'L\'adresse 185.10.30.74 est une adresse de classe :',
+   choices:['Classe A','Classe B','Classe C'],
+   answer:3},
+  {id:32, domain:'IP', text:'Quelle est la représentation binaire de 0xEB ?',
+   choices:['11000111','11000011','11101011'],
+   answer:3},
+  {id:33, domain:'IP', text:'Le masque /25 en notation décimale est :',
+   choices:['255.255.255.192','255.255.255.128','255.255.255.240'],
+   answer:2},
+  {id:34, domain:'IP', text:'L\'adresse 11.26.49.1 est :',
+   choices:['Privée classe A','Publique classe A','Privée classe B'],
+   answer:2},
+  {id:35, domain:'IP', text:'Quelle adresse fait partie des adresses privées ?',
+   choices:['11.26.49.1','172.32.64.9','10.59.13.8'],
+   answer:3},
+  {id:36, domain:'IP', text:'Combien d\'hôtes utilisables offre un réseau /25 ?',
+   choices:['128','254','126'],
+   answer:3},
+  {id:37, domain:'IP', text:'Quelle est la plage d\'adresses IP valides de la classe B ?',
+   choices:['128.0.0.1 à 191.255.255.254','128.0.0.1 à 192.255.255.254','127.0.0.1 à 192.255.255.254'],
+   answer:1},
+  {id:38, domain:'IP', text:'La représentation décimale de l\'adresse binaire 1101 0010. 0101 0010. 1011 1101. 1001 0111 est :',
+   choices:['172.132.111.30','210.82.189.151','172.100.155.220'],
+   answer:4},
+  {id:39, domain:'IP', text:'Quelle est la longueur standard du masque de sous-réseau pour un réseau de classe C ?',
+   choices:['/16','/24','/30'],
+   answer:2},
+  {id:40, domain:'IP', text:'La plage d\'hôtes valides du sous-réseau 10.0.0.64/26 est :',
+   choices:['10.0.0.64 – 10.0.0.127','10.0.0.65 – 10.0.0.126','10.0.0.66 – 10.0.0.126'],
+   answer:2},
+
+  // ─── DOMAINE PROTOCOLES (20 questions) ───
+  {id:41, domain:'PROTO', text:'Le protocole ARP permet :',
+   choices:['La résolution d\'une adresse MAC en adresse IP','La résolution d\'une adresse IP en adresse MAC','Tester la connectivité réseau'],
+   answer:2},
+  {id:42, domain:'PROTO', text:'Le protocole RARP permet :',
+   choices:['La résolution d\'une adresse IP en adresse MAC','La résolution d\'une adresse MAC en adresse IP','L\'attribution automatique d\'adresses IP'],
+   answer:2},
+  {id:43, domain:'PROTO', text:'Le numéro de port du protocole HTTPS est :',
+   choices:['21','53','443'],
+   answer:3},
+  {id:44, domain:'PROTO', text:'Le(s) numéro(s) de port du protocole DHCP (serveur/client) sont :',
+   choices:['67 uniquement','68 uniquement','69'],
+   answer:4},
+  {id:45, domain:'PROTO', text:'Le numéro de port du protocole DNS est :',
+   choices:['23','80','53'],
+   answer:3},
+  {id:46, domain:'PROTO', text:'Le numéro de port du protocole POP3 est :',
+   choices:['53','443','110'],
+   answer:3},
+  {id:47, domain:'PROTO', text:'Le numéro de port du protocole IMAP est :',
+   choices:['110','143','25'],
+   answer:2},
+  {id:48, domain:'PROTO', text:'Le numéro de port du protocole SSH est :',
+   choices:['23','21','22'],
+   answer:3},
+  {id:49, domain:'PROTO', text:'Le protocole TCP est :',
+   choices:['Rapide mais peu fiable','Non orienté connexion','Orienté connexion'],
+   answer:3},
+  {id:50, domain:'PROTO', text:'Le three-way handshake TCP suit l\'ordre :',
+   choices:['SYN → ACK → SYN-ACK','SYN → SYN-ACK → ACK','SYN-ACK → SYN → ACK'],
+   answer:2},
+  {id:51, domain:'PROTO', text:'Quel protocole de la couche application utilise UDP ?',
+   choices:['HTTP','FTP','DHCP'],
+   answer:3},
+  {id:52, domain:'PROTO', text:'Le protocole ICMP est principalement utilisé pour :',
+   choices:['Livrer des données de manière fiable','Diagnostiquer les problèmes de communication réseau','Résoudre les noms de domaine'],
+   answer:2},
+  {id:53, domain:'PROTO', text:'Le processus DORA concerne le protocole :',
+   choices:['DNS','ARP','DHCP'],
+   answer:3},
+  {id:54, domain:'PROTO', text:'Le numéro de port du protocole SMTP est :',
+   choices:['110','143','25'],
+   answer:3},
+  {id:55, domain:'PROTO', text:'Le numéro de port du protocole SNMP est :',
+   choices:['123','69','161'],
+   answer:3},
+  {id:56, domain:'PROTO', text:'Le protocole NTP utilise le port :',
+   choices:['161 UDP','69 UDP','123 UDP'],
+   answer:3},
+  {id:57, domain:'PROTO', text:'Le protocole TFTP utilise le port :',
+   choices:['21 TCP','69 UDP','22 TCP'],
+   answer:2},
+  {id:58, domain:'PROTO', text:'Le protocole SIP gère :',
+   choices:['Le routage des paquets IP','L\'attribution des adresses IP','Les sessions multimédia et VoIP'],
+   answer:3},
+  {id:59, domain:'PROTO', text:'La commande dig permet de :',
+   choices:['Diagnostiquer les dysfonctionnements DNS','Interroger des serveurs DHCP','Afficher les interfaces réseau'],
+   answer:1},
+  {id:60, domain:'PROTO', text:'Le numéro de port de contrôle du protocole FTP est :',
+   choices:['20','23','21'],
+   answer:3},
+
+  // ─── DOMAINE ÉQUIPEMENTS (20 questions) ───
+  {id:61, domain:'EQUIP', text:'Un Hub (concentrateur) fonctionne à la couche OSI :',
+   choices:['Couche 2','Couche 3','Couche 1'],
+   answer:3},
+  {id:62, domain:'EQUIP', text:'Un commutateur (switch) segmente :',
+   choices:['Les domaines de collision','Les domaines de broadcast','Les deux à la fois'],
+   answer:1},
+  {id:63, domain:'EQUIP', text:'Un routeur fonctionne à la couche OSI :',
+   choices:['Couche 1','Couche 2','Couche 3'],
+   answer:3},
+  {id:64, domain:'EQUIP', text:'Un pont (bridge) dispose de combien de ports physiques ?',
+   choices:['1','2','4'],
+   answer:2},
+  {id:65, domain:'EQUIP', text:'Que fait un commutateur de couche 2 lorsque l\'adresse MAC de destination n\'est pas dans sa table ?',
+   choices:['Il initie une requête ARP','Il transmet la trame à tous les ports sauf le port source','Il informe l\'hôte que la trame ne peut être livrée'],
+   answer:2},
+  {id:66, domain:'EQUIP', text:'Un proxy web permet de :',
+   choices:['Router les paquets IP','Filtrer les URLs et contrôler l\'accès Internet','Assigner des adresses MAC'],
+   answer:2},
+  {id:67, domain:'EQUIP', text:'Un onduleur (UPS) assure :',
+   choices:['Le filtrage par adresse MAC','Le routage et l\'acheminement des paquets IP','La segmentation TCP et UDP'],
+   answer:4},
+  {id:68, domain:'EQUIP', text:'Un switch de niveau 3 (L3) se distingue du switch L2 par :',
+   choices:['Il gère uniquement les adresses MAC','Il peut router les paquets IP entre sous-réseaux','Il opère à la couche physique'],
+   answer:2},
+  {id:69, domain:'EQUIP', text:'Une interface virtuelle de commutateur (SVI) permet :',
+   choices:['L\'administration à distance ou le routage inter-VLAN','D\'augmenter la vitesse des ports physiques','De créer des tunnels chiffrés'],
+   answer:1},
+  {id:70, domain:'EQUIP', text:'Le WDS (Wireless Distribution System) permet :',
+   choices:['L\'interconnexion de plusieurs points d\'accès sans fil','Le chiffrement des trames Wi-Fi','La détection des intrusions sans fil'],
+   answer:1},
+  {id:71, domain:'EQUIP', text:'CSMA/CA est la méthode d\'accès utilisée dans :',
+   choices:['Ethernet filaire','Token Ring','Wi-Fi'],
+   answer:3},
+  {id:72, domain:'EQUIP', text:'CSMA/CD est la méthode d\'accès utilisée dans :',
+   choices:['Wi-Fi 802.11','Ethernet filaire','Bluetooth'],
+   answer:2},
+  {id:73, domain:'EQUIP', text:'En topologie étoile avec commutateur, une trame est envoyée :',
+   choices:['Sur tous les ports','Uniquement sur le port de destination','En broadcast systématique'],
+   answer:2},
+  {id:74, domain:'EQUIP', text:'Un répéteur fonctionne à la couche OSI :',
+   choices:['Couche 2','Couche 3','Couche 1'],
+   answer:3},
+  {id:75, domain:'EQUIP', text:'Un pont permet d\'interconnecter deux segments de réseaux :',
+   choices:['De technologies différentes','De même technologie','Avec des protocoles différents'],
+   answer:2},
+  {id:76, domain:'EQUIP', text:'Quel dispositif réseau est généralement utilisé pour connecter différents réseaux locaux ensemble ?',
+   choices:['Commutateur','Pont','Répéteur'],
+   answer:4},
+  {id:77, domain:'EQUIP', text:'La taille maximale des données utiles dans une trame Ethernet est :',
+   choices:['512 octets','2048 octets','1500 octets'],
+   answer:3},
+  {id:78, domain:'EQUIP', text:'Quel outil Linux permet d\'afficher les interfaces réseau ?',
+   choices:['grep','ps','ifconfig'],
+   answer:3},
+  {id:79, domain:'EQUIP', text:'Quel outil est utilisé pour analyser le trafic réseau ?',
+   choices:['IPsec','OpenVPN','WireShark'],
+   answer:3},
+  {id:80, domain:'EQUIP', text:'Dans un routeur Cisco, la configuration sauvegardée est stockée dans la mémoire :',
+   choices:['Flash','ROM','NVRAM'],
+   answer:3},
+
+  // ─── DOMAINE VLAN / ROUTAGE / WAN (20 questions) ───
+  {id:81, domain:'VLAN', text:'La norme définissant le concept du VLAN est :',
+   choices:['IEEE 802.3','IEEE 802.11','IEEE 802.1Q'],
+   answer:3},
+  {id:82, domain:'VLAN', text:'Deux VLANs différents peuvent communiquer directement :',
+   choices:['Oui, via un hub','Oui, via un switch L2','Non, ils nécessitent un routeur ou un switch L3'],
+   answer:3},
+  {id:83, domain:'VLAN', text:'Le protocole STP (Spanning Tree Protocol) permet d\'éviter :',
+   choices:['Les conflits d\'adresses IP','Les boucles de commutation Ethernet','La surcharge des tables ARP'],
+   answer:2},
+  {id:84, domain:'VLAN', text:'La distance administrative du protocole OSPF est :',
+   choices:['100','120','110'],
+   answer:3},
+  {id:85, domain:'VLAN', text:'La distance administrative du protocole RIP est :',
+   choices:['90','110','120'],
+   answer:3},
+  {id:86, domain:'VLAN', text:'La distance administrative de la route statique est :',
+   choices:['0','1','10'],
+   answer:2},
+  {id:87, domain:'VLAN', text:'La distance administrative d\'EIGRP interne est :',
+   choices:['100','110','90'],
+   answer:3},
+  {id:88, domain:'VLAN', text:'L\'algorithme utilisé par OSPF pour calculer le plus court chemin est :',
+   choices:['Bellman-Ford','Hybride','Dijkstra'],
+   answer:3},
+  {id:89, domain:'VLAN', text:'L\'algorithme de routage à vecteur de distance est utilisé par :',
+   choices:['OSPF','IS-IS','RIP'],
+   answer:3},
+  {id:90, domain:'VLAN', text:'La métrique de RIP est :',
+   choices:['La bande passante','Le délai','Le nombre de sauts'],
+   answer:3},
+  {id:91, domain:'VLAN', text:'Le nombre maximum de sauts RIP avant qu\'un réseau soit considéré inaccessible est :',
+   choices:['15','16','255'],
+   answer:4},
+  {id:92, domain:'VLAN', text:'La route par défaut correspond à l\'adresse réseau :',
+   choices:['255.255.255.255','192.168.0.0/0','0.0.0.0/0'],
+   answer:3},
+  {id:93, domain:'VLAN', text:'Le NAT traduit :',
+   choices:['Les noms de domaine en adresses IP','Les adresses MAC en adresses IP','Les adresses privées en adresses publiques'],
+   answer:3},
+  {id:94, domain:'VLAN', text:'La technologie PAT (NAT overload) permet :',
+   choices:['Une IP publique par machine interne','Plusieurs machines de partager une seule IP publique via les ports','Le routage entre deux VLANs'],
+   answer:2},
+  {id:95, domain:'VLAN', text:'La technologie WAN point-à-point dédiée (connexion constante entre deux sites) utilise :',
+   choices:['Frame Relay','MPLS','Des lignes louées'],
+   answer:3},
+  {id:96, domain:'VLAN', text:'MPLS effectue la commutation grâce à :',
+   choices:['Des adresses MAC','Des adresses IP','Des labels'],
+   answer:3},
+  {id:97, domain:'VLAN', text:'Quelle technologie assure un accès distant fiable et sécurisé pour un télétravailleur ?',
+   choices:['Un accès haut débit par câble','Un tunnel VPN chiffré','Une connexion VoIP'],
+   answer:2},
+  {id:98, domain:'VLAN', text:'WireGuard est un protocole VPN caractérisé par :',
+   choices:['Lent, basé sur TCP','Ancien, basé sur L2TP','Moderne, rapide, basé sur UDP'],
+   answer:3},
+  {id:99, domain:'VLAN', text:'IPSec en mode tunnel :',
+   choices:['Chiffre uniquement la charge utile','Cache les adresses IP source et destination réelles','N\'utilise pas de clés de chiffrement'],
+   answer:2},
+  {id:100, domain:'VLAN', text:'Le protocole VTP (VLAN Trunking Protocol) permet de :',
+   choices:['Éviter les boucles de commutation','Éviter les incohérences de configuration VLAN sur le réseau','Chiffrer les trames VLAN'],
+   answer:2}
+];
+
+const domainMeta = {
+  OSI:   { label:'OSI / TCP-IP',      cls:'domain-osi'   },
+  IP:    { label:'Adressage IPv4',     cls:'domain-ip'    },
+  PROTO: { label:'Protocoles',         cls:'domain-proto' },
+  EQUIP: { label:'Équipements',        cls:'domain-equip' },
+  VLAN:  { label:'VLAN / Routage',     cls:'domain-vlan'  },
+};
+
+let answered = {};
+let currentFilter = 'all';
+
+function buildCards() {
+  const container = document.getElementById('main-container');
+  container.innerHTML = '';
+  questions.forEach(q => {
+    const card = document.createElement('div');
+    card.className = 'q-card';
+    card.dataset.id = q.id;
+    card.dataset.domain = q.domain;
+
+    const allChoices = [...q.choices, 'Toutes les réponses sont fausses'];
+    const correctIdx = q.answer; // 1-based
+
+    const choicesHTML = allChoices.map((c, i) => {
+      const num = i + 1;
+      return `<button class="choice" data-q="${q.id}" data-c="${num}" onclick="selectAnswer(${q.id}, ${num}, ${correctIdx})" ${answered[q.id]!==undefined?'disabled':''}>
+        <span class="choice-num">${num}.</span>
+        <span>${c}</span>
+      </button>`;
+    }).join('');
+
+    const dm = domainMeta[q.domain];
+    card.innerHTML = `
+      <div class="q-header">
+        <div class="q-num">${q.id}</div>
+        <div>
+          <div class="q-domain ${dm.cls}">${dm.label}</div>
+          <div class="q-text">${q.text}</div>
+        </div>
+      </div>
+      <div class="q-body">${choicesHTML}</div>
+      <div class="q-result" id="res-${q.id}"></div>
+    `;
+
+    // Re-apply state if already answered
+    if (answered[q.id] !== undefined) {
+      restoreCardState(card, q.id, answered[q.id], correctIdx);
+    }
+
+    container.appendChild(card);
+  });
+  applyFilter(currentFilter);
+}
+
+function selectAnswer(qId, chosen, correct) {
+  if (answered[qId] !== undefined) return;
+  answered[qId] = chosen;
+
+  const card = document.querySelector(`.q-card[data-q-id]`) || document.querySelector(`.q-card[data-id="${qId}"]`);
+  const allChoices = card.querySelectorAll('.choice');
+  allChoices.forEach(btn => { btn.disabled = true; });
+
+  restoreCardState(card, qId, chosen, correct);
+  updateStats();
+}
+
+function restoreCardState(card, qId, chosen, correct) {
+  const allChoices = card.querySelectorAll('.choice');
+  allChoices.forEach(btn => {
+    btn.disabled = true;
+    const c = parseInt(btn.dataset.c);
+    if (c === correct) btn.classList.add('correct-ans');
+    if (c === chosen && chosen !== correct) btn.classList.add('wrong-ans');
+    if (c === chosen && chosen === correct) btn.classList.add('selected');
+  });
+
+  const resDiv = card.querySelector('.q-result');
+  if (chosen === correct) {
+    resDiv.className = 'q-result show ok';
+    resDiv.innerHTML = '✓ &nbsp;CORRECT';
+    card.classList.add('answered-correct');
+  } else {
+    resDiv.className = 'q-result show ko';
+    resDiv.innerHTML = `✗ &nbsp;INCORRECT — Bonne réponse : ${correct}`;
+    card.classList.add('answered-wrong');
+  }
+}
+
+function updateStats() {
+  const total = Object.keys(answered).length;
+  let correct = 0;
+  questions.forEach(q => {
+    if (answered[q.id] !== undefined && answered[q.id] === q.answer) correct++;
+  });
+  const wrong = total - correct;
+  document.getElementById('s-total').textContent = total;
+  document.getElementById('s-correct').textContent = correct;
+  document.getElementById('s-wrong').textContent = wrong;
+  document.getElementById('s-score').textContent = total > 0 ? Math.round(correct/total*100)+'%' : '—';
+
+  const fill = document.getElementById('progress-fill');
+  fill.style.width = (total / questions.length * 100) + '%';
+}
+
+function filterDomain(domain, btn) {
+  currentFilter = domain;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilter(domain);
+}
+
+function applyFilter(domain) {
+  document.querySelectorAll('.q-card').forEach(card => {
+    if (domain === 'all' || card.dataset.domain === domain) {
+      card.classList.remove('hidden');
+    } else {
+      card.classList.add('hidden');
+    }
+  });
+}
+
+function resetAll() {
+  if (!confirm('Réinitialiser toutes les réponses ?')) return;
+  answered = {};
+  updateStats();
+  buildCards();
+}
+
+buildCards();
+updateStats();
+</script>
+</body>
+</html>
