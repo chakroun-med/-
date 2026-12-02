@@ -1,0 +1,3484 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3812 >>
+stream
+0.043 0.090 0.188 rg
+0.00 0.00 595.28 841.89 re f
+0.133 0.722 0.812 rg
+0.00 832.89 595.28 9.00 re f
+0.620 0.720 0.820 rg
+BT /F2 7.50 Tf 1 0 0 1 393.00 799.39 Tm (GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.133 0.722 0.812 rg
+BT /F2 9.00 Tf 1 0 0 1 64.00 692.89 Tm (MEF 2026 · DÉVELOPPEMENT INFORMATIQUE) Tj ET
+0.133 0.722 0.812 rg
+BT /F2 12.00 Tf 1 0 0 1 64.00 555.89 Tm (PARTIE 02) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 27.00 Tf 1 0 0 1 64.00 504.89 Tm (FONDAMENTAUX) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 24.00 Tf 1 0 0 1 64.00 470.89 Tm (DE L’INFORMATIQUE) Tj ET
+0.133 0.722 0.812 RG
+3.00 w 64.00 450.89 m 132.00 450.89 l S
+0.830 0.880 0.930 rg
+BT /F1 11.00 Tf 1 0 0 1 64.00 416.89 Tm (Les notions essentielles pour comprendre le fonctionnement) Tj ET
+0.830 0.880 0.930 rg
+BT /F1 11.00 Tf 1 0 0 1 64.00 400.89 Tm (d’un ordinateur, représenter les données et maîtriser les) Tj ET
+0.830 0.880 0.930 rg
+BT /F1 11.00 Tf 1 0 0 1 64.00 384.89 Tm (bases des systèmes informatiques.) Tj ET
+0.690 0.780 0.870 rg
+BT /F1 8.50 Tf 1 0 0 1 64.00 339.39 Tm (Cours progressif · Exemples expliqués · Exercices corrigés) Tj ET
+0.080 0.160 0.280 rg
+64.00 268.89 266.00 28.00 re f
+0.200 0.310 0.430 RG
+64.00 268.89 266.00 28.00 re S
+0.840 0.890 0.940 rg
+BT /F1 8.20 Tf 1 0 0 1 74.00 279.69 Tm (Concours Technicien de 3ème grade — Échelle 9) Tj ET
+0.100 0.260 0.390 RG
+1.1 w 591 131.89 m 591 151.7728 574.8828 167.89 555 167.89 c 535.1172 167.89 519 151.7728 519 131.89 c 519 112.00719999999998 535.1172 95.88999999999999 555 95.88999999999999 c 574.8828 95.88999999999999 591 112.00719999999998 591 131.89 c S
+0.100 0.260 0.390 RG
+1.1 w 617 131.89 m 617 166.1326 589.2426 193.89 555 193.89 c 520.7574 193.89 493 166.1326 493 131.89 c 493 97.64739999999998 520.7574 69.88999999999999 555 69.88999999999999 c 589.2426 69.88999999999999 617 97.64739999999998 617 131.89 c S
+0.100 0.260 0.390 RG
+1.1 w 643 131.89 m 643 180.49239999999998 603.6024 219.89 555 219.89 c 506.3976 219.89 467 180.49239999999998 467 131.89 c 467 83.28759999999998 506.3976 43.889999999999986 555 43.889999999999986 c 603.6024 43.889999999999986 643 83.28759999999998 643 131.89 c S
+0.130 0.720 0.810 rg
+445 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+445 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+445 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+445 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+445 621.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+457 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+457 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+457 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+457 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+457 621.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+469 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+469 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+469 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+469 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+469 621.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+481 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+481 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+481 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+481 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+481 621.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+493 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+493 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+493 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+493 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+493 621.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+505 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+505 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+505 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+505 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+505 621.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+517 673.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+517 660.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+517 647.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+517 634.89 1.5 1.5 re f
+0.130 0.720 0.810 rg
+517 621.89 1.5 1.5 re f
+0.610 0.700 0.800 rg
+BT /F1 7.30 Tf 1 0 0 1 64.00 39.59 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7593 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (2) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 769.09 Tm (Repères de lecture) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 734.69 Tm (Sommaire) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 724.69 m 553.28 724.69 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 705.89 Tm (Cette partie pose les bases nécessaires avant l’étude de l’algorithmique, de la programmation, des bases de données et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 693.69 Tm (des réseaux.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 677.39 Tm (- Introduction à l’informatique — données, traitement et composants d’un système) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 661.39 Tm (- Architecture d’un ordinateur — processeur, mémoire, stockage et entrées/sorties) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 645.39 Tm (- Processeur et mémoire — cycle d’instruction, cœurs, cache, RAM et mémoire virtuelle) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 629.39 Tm (- Systèmes de numération — bases 2, 10 et 16, conversions guidées) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 613.39 Tm (- Codage des caractères — ASCII, Unicode, UTF-8, UTF-16 et UTF-32) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 597.39 Tm (- Logiciels et systèmes d’exploitation — rôles, composants et catégories) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 581.39 Tm (- Fichiers et formats de données — extensions, formats, compression et bonnes pratiques) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 565.39 Tm (- Synthèse et exercices corrigés — révision rapide et vérification des acquis) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 547.29 Tm (Comment utiliser cette partie ?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 534.49 Tm (Commencez par comprendre les explications et les schémas. Refaites ensuite les conversions sans regarder les étapes,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 522.29 Tm (puis répondez aux exercices de synthèse. Les termes en gras sont des notions à connaître et à distinguer clairement en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 510.09 Tm (concours.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 495.29 Tm (Les contenus sont rédigés en français et reformulés à des fins pédagogiques. Les références utilisées sont indiquées à la fin de cette partie.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 479.89 Tm (Chapitre 01 · Comprendre l’informatique) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 445.49 Tm (1. Introduction à l’informatique) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 435.49 m 553.28 435.49 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 416.69 Tm (L’informatique étudie le traitement automatique de l’information à l’aide d’ordinateurs et de programmes.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 387.29 Tm (1.1 Donnée, information et traitement) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 375.29 Tm (Le trajet des données) Tj ET
+0.930 0.970 0.980 rg
+42.00 320.29 115.07 47.00 re f
+0.133 0.722 0.812 rg
+42.00 365.29 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 351.29 Tm (Entrée) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 337.29 Tm (Notes saisies) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 159.07 344.29 m 171.07 344.29 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 348.29 m 171.07 344.29 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 340.29 m 171.07 344.29 l S
+0.930 0.970 0.980 rg
+174.07 320.29 115.07 47.00 re f
+0.133 0.722 0.812 rg
+174.07 365.29 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 181.07 351.29 Tm (Traitement) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 181.07 337.29 Tm (Calcul de la moyenne) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 291.14 344.29 m 303.14 344.29 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 348.29 m 303.14 344.29 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 340.29 m 303.14 344.29 l S
+0.930 0.970 0.980 rg
+306.14 320.29 115.07 47.00 re f
+0.133 0.722 0.812 rg
+306.14 365.29 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 313.14 351.29 Tm (Sortie) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 313.14 337.29 Tm (Moyenne affichee) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 423.21 344.29 m 435.21 344.29 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 348.29 m 435.21 344.29 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 340.29 m 435.21 344.29 l S
+0.930 0.970 0.980 rg
+438.21 320.29 115.07 47.00 re f
+0.133 0.722 0.812 rg
+438.21 365.29 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 445.21 351.29 Tm (Stockage) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 445.21 337.29 Tm (Résultat conservé) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 303.49 Tm (Une donnée est une valeur enregistrée ou observée : un nombre, un nom, une date, une image ou une mesure. Une) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 291.29 Tm (information est une donnée interprétée dans un contexte et qui a un sens pour son utilisateur. Par exemple, « 18 » est) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 279.09 Tm (une donnée ; « la température mesurée est de 18 °C » est une information plus précise.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 262.89 Tm (Un traitement informatique reçoit des données, applique des opérations définies par un programme, puis produit un) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 250.69 Tm (résultat. Selon le besoin, le résultat peut être affiché, transmis ou enregistré.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 234.49 Tm (1 · Entrée Données saisies ou reçues) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 218.29 Tm (2 · Traitement Calculs et règles du programme) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 202.09 Tm (3 · Sortie Résultat présenté à l’utilisateur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 185.89 Tm (4 · Stockage Conservation pour un usage ultérieur) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 167.49 Tm (Exemple : calcul d’une moyenne) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 154.69 Tm (Entrée : notes 12, 15 et 17. Traitement : additionner les notes, puis diviser la somme par 3. Sortie : moyenne égale à) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 142.49 Tm (14,67. Stockage : enregistrer le résultat dans un fichier ou une base de données.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 113.09 Tm (1.2 Système informatique : matériel et logiciel) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 104.29 Tm (Un système informatique combine des éléments matériels \(hardware\), des programmes \(software\), des données et des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 92.09 Tm (utilisateurs. Ces éléments coopèrent : le logiciel donne des instructions, tandis que le matériel les exécute et transporte) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 79.89 Tm (ou conserve les données.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 11746 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (3) Tj ET
+0.043 0.090 0.188 rg
+42.00 757.29 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 757.29 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 766.29 Tm (Élément) Tj ET
+0.043 0.090 0.188 rg
+164.71 757.29 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 757.29 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 766.29 Tm (Rôle) Tj ET
+0.043 0.090 0.188 rg
+384.56 757.29 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 757.29 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 766.29 Tm (Exemples) Tj ET
+1.000 1.000 1.000 rg
+42.00 727.09 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 727.09 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 745.69 Tm (Matériel) Tj ET
+1.000 1.000 1.000 rg
+164.71 727.09 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 727.09 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 745.69 Tm (Éléments physiques qui reçoivent, traitent, affichent ou) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 736.09 Tm (stockent les données.) Tj ET
+1.000 1.000 1.000 rg
+384.56 727.09 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 727.09 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 745.69 Tm (Processeur, RAM, écran, clavier, SSD.) Tj ET
+1.000 1.000 1.000 rg
+42.00 696.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 696.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 715.49 Tm (Logiciel) Tj ET
+1.000 1.000 1.000 rg
+164.71 696.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 696.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 715.49 Tm (Instructions et programmes qui indiquent au matériel) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 705.89 Tm (quelles opérations réaliser.) Tj ET
+1.000 1.000 1.000 rg
+384.56 696.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 696.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 715.49 Tm (Système d’exploitation, navigateur,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 705.89 Tm (traitement de texte.) Tj ET
+1.000 1.000 1.000 rg
+42.00 676.29 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 676.29 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 685.29 Tm (Données) Tj ET
+1.000 1.000 1.000 rg
+164.71 676.29 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 676.29 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 685.29 Tm (Valeurs utilisées ou produites par les programmes.) Tj ET
+1.000 1.000 1.000 rg
+384.56 676.29 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 676.29 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 685.29 Tm (Texte, image, note, fichier client.) Tj ET
+1.000 1.000 1.000 rg
+42.00 646.09 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 646.09 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 664.69 Tm (Utilisateur) Tj ET
+1.000 1.000 1.000 rg
+164.71 646.09 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 646.09 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 664.69 Tm (Personne ou autre système qui fournit des demandes) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 655.09 Tm (et exploite les résultats.) Tj ET
+1.000 1.000 1.000 rg
+384.56 646.09 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 646.09 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 664.69 Tm (Agent, étudiant, application distante.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 620.09 Tm (1.3 Des ordinateurs de formes différentes) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 611.29 Tm (Le principe de traitement est commun à de nombreux appareils, mais leur taille, leur puissance, leur consommation et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 599.09 Tm (leur usage varient.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 582.89 Tm (Ordinateur personnel PC fixe ou portable conçu pour un usage individuel.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 566.69 Tm (Serveur Ordinateur qui fournit des services ou des ressources à d’autres machines.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 550.49 Tm (Système embarqué Ordinateur intégré dans un équipement, par exemple un véhicule ou un appareil domestique.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 534.29 Tm (Supercalculateur Système conçu pour exécuter un très grand nombre de calculs, souvent en parallèle.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 515.89 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 503.09 Tm (L’informatique ne se limite pas à la programmation : elle comprend le matériel, les logiciels, les données, les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 490.89 Tm (communications et les personnes qui utilisent les systèmes. Un ordinateur reçoit, traite, restitue et conserve de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 478.69 Tm (l’information.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 463.89 Tm (Références du chapitre : [1].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 446.29 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 433.49 Tm (1. Quelle différence faites-vous entre une donnée et une information ? 2. Dans un distributeur automatique, citez un) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 421.29 Tm (exemple d’entrée, de traitement et de sortie.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 405.09 Tm (Chapitre 02 · Les composants et leurs échanges) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 370.69 Tm (2. Architecture d’un ordinateur) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 360.69 m 553.28 360.69 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 341.89 Tm (L’architecture décrit les principaux composants d’un ordinateur et la manière dont ils échangent des instructions et des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 329.69 Tm (données.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 300.29 Tm (2.1 Les blocs fonctionnels) Tj ET
+0.043 0.090 0.188 rg
+42.00 279.69 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 279.69 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 288.69 Tm (Bloc) Tj ET
+0.043 0.090 0.188 rg
+164.71 279.69 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 279.69 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 288.69 Tm (Fonction) Tj ET
+0.043 0.090 0.188 rg
+384.56 279.69 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 279.69 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 288.69 Tm (Exemples) Tj ET
+1.000 1.000 1.000 rg
+42.00 249.49 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 249.49 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 268.09 Tm (Unité centrale de traitement) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 258.49 Tm (\(CPU\)) Tj ET
+1.000 1.000 1.000 rg
+164.71 249.49 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 249.49 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 268.09 Tm (Exécute les instructions et coordonne une partie des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 258.49 Tm (opérations.) Tj ET
+1.000 1.000 1.000 rg
+384.56 249.49 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 249.49 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 268.09 Tm (Processeur Intel, AMD, Apple ou ARM.) Tj ET
+1.000 1.000 1.000 rg
+42.00 219.29 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 219.29 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 237.89 Tm (Mémoire principale) Tj ET
+1.000 1.000 1.000 rg
+164.71 219.29 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 219.29 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 237.89 Tm (Garde temporairement les programmes et les données) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 228.29 Tm (dont le processeur a besoin rapidement.) Tj ET
+1.000 1.000 1.000 rg
+384.56 219.29 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 219.29 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 237.89 Tm (RAM.) Tj ET
+1.000 1.000 1.000 rg
+42.00 189.09 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 189.09 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 207.69 Tm (Stockage secondaire) Tj ET
+1.000 1.000 1.000 rg
+164.71 189.09 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 189.09 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 207.69 Tm (Conserve durablement les fichiers et programmes,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 198.09 Tm (même lorsque l’appareil est éteint.) Tj ET
+1.000 1.000 1.000 rg
+384.56 189.09 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 189.09 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 207.69 Tm (SSD, disque dur, clé USB.) Tj ET
+1.000 1.000 1.000 rg
+42.00 158.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 158.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 177.49 Tm (Entrées / sorties) Tj ET
+1.000 1.000 1.000 rg
+164.71 158.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 158.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 177.49 Tm (Permettent de recevoir des données et de présenter ou) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 167.89 Tm (transmettre les résultats.) Tj ET
+1.000 1.000 1.000 rg
+384.56 158.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 158.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 177.49 Tm (Clavier, écran, imprimante, carte réseau.) Tj ET
+1.000 1.000 1.000 rg
+42.00 128.69 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 128.69 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 147.29 Tm (Carte mère et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 137.69 Tm (interconnexions) Tj ET
+1.000 1.000 1.000 rg
+164.71 128.69 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 128.69 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 147.29 Tm (Accueillent les composants et assurent leur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 137.69 Tm (communication.) Tj ET
+1.000 1.000 1.000 rg
+384.56 128.69 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 128.69 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 147.29 Tm (Circuits, contrôleurs, bus.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 102.69 Tm (2.2 Processeur : unité de commande et unité arithmétique et logique) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 93.89 Tm (Le processeur comprend plusieurs circuits. L’unité de commande récupère et interprète les instructions, puis organise) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 81.69 Tm (leur exécution. L’unité arithmétique et logique \(UAL / ALU\) réalise des opérations comme l’addition, la comparaison et les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 69.49 Tm (opérations logiques. Les registres sont de très petites zones de stockage internes, utilisées pour garder temporairement) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 57.29 Tm (des valeurs ou des instructions en cours.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 9182 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (4) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 755.89 Tm (2.3 Mémoire et stockage ne sont pas la même chose) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 743.89 Tm (Du fichier au programme en cours) Tj ET
+0.930 0.970 0.980 rg
+42.00 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+42.00 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 719.89 Tm (SSD) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 705.89 Tm (Programme conservé) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 203.09 712.89 m 215.09 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 716.89 m 215.09 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 708.89 m 215.09 712.89 l S
+0.930 0.970 0.980 rg
+218.09 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+218.09 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 225.09 719.89 Tm (RAM) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 225.09 705.89 Tm (Instructions chargées) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 379.19 712.89 m 391.19 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 716.89 m 391.19 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 708.89 m 391.19 712.89 l S
+0.930 0.970 0.980 rg
+394.19 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+394.19 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 401.19 719.89 Tm (Processeur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 401.19 705.89 Tm (Instructions exécutées) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 672.09 Tm (La RAM conserve temporairement les données nécessaires aux programmes en cours. Elle est généralement volatile :) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 659.89 Tm (son contenu disparaît quand l’alimentation est coupée. Le SSD ou le disque dur conserve les fichiers plus longtemps. Il) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 647.69 Tm (est non volatil. Quand un programme démarre, le système d’exploitation le lit depuis le stockage et charge en mémoire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 635.49 Tm (les parties dont l’exécution a besoin.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 617.09 Tm (Confusion fréquente) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 604.29 Tm (« Mon ordinateur a 16 Go de mémoire » désigne généralement la RAM. « Mon ordinateur a un SSD de 512 Go » décrit sa) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 592.09 Tm (capacité de stockage. Une grande capacité de SSD ne remplace pas une quantité suffisante de RAM, et inversement.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 562.69 Tm (2.4 Bus et échanges) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 553.89 Tm (Un bus est un ensemble de lignes ou de mécanismes de communication entre composants. Dans le modèle pédagogique) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 541.69 Tm (classique, on distingue :) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 525.39 Tm (- Bus de données : transporte les valeurs échangées.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 509.39 Tm (- Bus d’adresses : indique l’emplacement mémoire ou le périphérique visé.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 493.39 Tm (- Bus de commande : transporte des signaux de contrôle, par exemple lecture ou écriture.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 477.49 Tm (Les ordinateurs actuels utilisent des interconnexions plus complexes et parfois point à point ; les trois catégories restent) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 465.29 Tm (utiles pour comprendre le principe général des échanges.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 435.89 Tm (2.5 Programme enregistré : idée de Von Neumann) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 427.09 Tm (Dans le modèle de Von Neumann, les instructions du programme et les données sont conservées dans une mémoire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 414.89 Tm (accessible au processeur. Celui-ci lit une instruction, l’interprète, l’exécute, puis passe à la suite, sauf si une instruction) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 402.69 Tm (modifie l’ordre d’exécution. Ce modèle est une base de compréhension ; les architectures modernes ajoutent des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 390.49 Tm (caches, plusieurs cœurs et des mécanismes d’exécution parallèle.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 372.09 Tm (Exemple simplifié : afficher 2 + 3) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 359.19 Tm (- Le programme et les valeurs nécessaires sont présents sur le stockage.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 343.19 Tm (- Le système d’exploitation lance le programme et charge en RAM les éléments utiles.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 327.19 Tm (- Le processeur lit les instructions et les valeurs, effectue l’addition, puis prépare le résultat.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 311.19 Tm (- Le résultat est envoyé au programme, puis affiché à l’écran.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 282.09 Tm (2.6 Démarrage de l’ordinateur) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 270.09 Tm (Les étapes du démarrage) Tj ET
+0.930 0.970 0.980 rg
+42.00 215.09 115.07 47.00 re f
+0.133 0.722 0.812 rg
+42.00 260.09 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 246.09 Tm (UEFI) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 232.09 Tm (Initialise le matériel) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 159.07 239.09 m 171.07 239.09 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 243.09 m 171.07 239.09 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 235.09 m 171.07 239.09 l S
+0.930 0.970 0.980 rg
+174.07 215.09 115.07 47.00 re f
+0.133 0.722 0.812 rg
+174.07 260.09 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 181.07 246.09 Tm (Chargeur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 181.07 232.09 Tm (Lance le système) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 291.14 239.09 m 303.14 239.09 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 243.09 m 303.14 239.09 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 235.09 m 303.14 239.09 l S
+0.930 0.970 0.980 rg
+306.14 215.09 115.07 47.00 re f
+0.133 0.722 0.812 rg
+306.14 260.09 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 313.14 246.09 Tm (Système) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 313.14 232.09 Tm (Prépare les services) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 423.21 239.09 m 435.21 239.09 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 243.09 m 435.21 239.09 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 235.09 m 435.21 239.09 l S
+0.930 0.970 0.980 rg
+438.21 215.09 115.07 47.00 re f
+0.133 0.722 0.812 rg
+438.21 260.09 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 445.21 246.09 Tm (Session) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 445.21 232.09 Tm (Permet la connexion) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 198.29 Tm (Au démarrage, un micrologiciel \(firmware, souvent UEFI sur les ordinateurs récents\) initialise certains composants et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 186.09 Tm (sélectionne un périphérique de démarrage. Un chargeur lance ensuite le système d’exploitation, qui initialise ses) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 173.89 Tm (services et permet l’ouverture d’une session. Les détails dépendent du matériel et du système installé.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 155.49 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 142.69 Tm (Le processeur exécute, la mémoire principale aide l’exécution en cours, le stockage garde les données durablement et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 130.49 Tm (les périphériques assurent les entrées/sorties. Ces composants communiquent par des interconnexions matérielles.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 115.69 Tm (Références du chapitre : [1], [7].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 98.09 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 85.29 Tm (1. Pourquoi un programme est-il généralement chargé du SSD vers la RAM avant d’être exécuté ? 2. Associez : écran,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 73.09 Tm (SSD, RAM, UAL aux rôles « sortie », « conservation », « mémoire de travail », « calcul logique ou arithmétique ».) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 56.89 Tm (Chapitre 03 · Calcul et mémoire de travail) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 10529 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (5) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 750.89 Tm (3. Processeur et mémoire) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 740.89 m 553.28 740.89 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 722.09 Tm (Pour évaluer les performances, il faut regarder plusieurs facteurs : fréquence, nombre de cœurs, architecture, mémoire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 709.89 Tm (cache, RAM, stockage et charge logicielle.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 680.49 Tm (3.1 Le cycle d’exécution d’une instruction) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 668.49 Tm (Cycle simplifie d’une instruction) Tj ET
+0.930 0.970 0.980 rg
+42.00 613.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+42.00 658.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 644.49 Tm (Lecture) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 630.49 Tm (Récupérer l’instruction) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 159.07 637.49 m 171.07 637.49 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 641.49 m 171.07 637.49 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 633.49 m 171.07 637.49 l S
+0.930 0.970 0.980 rg
+174.07 613.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+174.07 658.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 181.07 644.49 Tm (Décodage) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 181.07 630.49 Tm (Identifier l’opération) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 291.14 637.49 m 303.14 637.49 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 641.49 m 303.14 637.49 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 633.49 m 303.14 637.49 l S
+0.930 0.970 0.980 rg
+306.14 613.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+306.14 658.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 313.14 644.49 Tm (Exécution) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 313.14 630.49 Tm (Effectuer l’opération) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 423.21 637.49 m 435.21 637.49 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 641.49 m 435.21 637.49 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 633.49 m 435.21 637.49 l S
+0.930 0.970 0.980 rg
+438.21 613.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+438.21 658.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 445.21 644.49 Tm (Résultat) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 445.21 630.49 Tm (Écrire si nécessaire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 596.69 Tm (Un processeur répète un cycle simplifié appelé cycle d’instruction . Cette représentation aide à comprendre son travail ;) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 584.49 Tm (les processeurs modernes peuvent chevaucher ou réordonner certaines opérations.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 568.29 Tm (Fetch · chercher Lire l’instruction en mémoire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 552.09 Tm (Decode · décoder Déterminer l’opération à effectuer) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 535.89 Tm (Execute · exécuter Calculer, comparer, déplacer ou contrôler) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 519.69 Tm (Write back · écrire Enregistrer le résultat si nécessaire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 503.49 Tm (Par exemple, une instruction d’addition peut demander au processeur de récupérer deux valeurs, de les additionner dans) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 491.29 Tm (l’UAL, puis de placer le résultat dans un registre ou en mémoire.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 461.89 Tm (3.2 Fréquence, cœurs et threads) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 452.99 Tm (- La fréquence d’horloge s’exprime en hertz \(Hz\), souvent en gigahertz \(GHz\). Elle indique le nombre de cycles) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 440.99 Tm (d’horloge par seconde. Elle ne signifie pas à elle seule le nombre d’instructions utiles terminées chaque seconde.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 424.99 Tm (- Un cœur est une unité de traitement capable d’exécuter des instructions. Un processeur multicœur peut réaliser) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 412.99 Tm (plusieurs flux de travail en parallèle lorsque le logiciel et le système le permettent.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 396.99 Tm (- Un thread matériel est un contexte d’exécution visible par le système d’exploitation. Certaines architectures) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 384.99 Tm (permettent à un cœur de gérer plusieurs threads matériels ; cela ne transforme pas un cœur physique en plusieurs) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 372.99 Tm (cœurs physiques.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 354.89 Tm (Piège de QCM) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 342.09 Tm (Comparer deux processeurs uniquement par leur fréquence est insuffisant. Les performances dépendent aussi de leur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 329.89 Tm (architecture, du nombre de cœurs, des caches, du type de tâche, du refroidissement, de la mémoire et du logiciel.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 300.49 Tm (3.3 Hiérarchie mémoire) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 288.49 Tm (Du plus proche du calcul au stockage durable) Tj ET
+0.930 0.970 0.980 rg
+42.00 233.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+42.00 278.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 264.49 Tm (Registres) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 250.49 Tm (Dans le processeur) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 159.07 257.49 m 171.07 257.49 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 261.49 m 171.07 257.49 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 253.49 m 171.07 257.49 l S
+0.930 0.970 0.980 rg
+174.07 233.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+174.07 278.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 181.07 264.49 Tm (Caches) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 181.07 250.49 Tm (Accès rapides) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 291.14 257.49 m 303.14 257.49 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 261.49 m 303.14 257.49 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 253.49 m 303.14 257.49 l S
+0.930 0.970 0.980 rg
+306.14 233.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+306.14 278.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 313.14 264.49 Tm (RAM) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 313.14 250.49 Tm (Travail en cours) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 423.21 257.49 m 435.21 257.49 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 261.49 m 435.21 257.49 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 253.49 m 435.21 257.49 l S
+0.930 0.970 0.980 rg
+438.21 233.49 115.07 47.00 re f
+0.133 0.722 0.812 rg
+438.21 278.49 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 445.21 264.49 Tm (SSD ou disque) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 445.21 250.49 Tm (Fichiers conservés) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 216.69 Tm (Plus une mémoire est proche du processeur, plus elle est généralement rapide et petite. Les grandes mémoires ou les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 204.49 Tm (supports persistants offrent davantage de capacité, mais l’accès est souvent plus lent.) Tj ET
+0.043 0.090 0.188 rg
+42.00 176.49 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 176.49 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 185.49 Tm (Niveau) Tj ET
+0.043 0.090 0.188 rg
+164.71 176.49 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 176.49 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 185.49 Tm (Caractéristiques générales) Tj ET
+0.043 0.090 0.188 rg
+384.56 176.49 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 176.49 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 185.49 Tm (Volatil ?) Tj ET
+1.000 1.000 1.000 rg
+42.00 155.89 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 155.89 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 164.89 Tm (Registres CPU) Tj ET
+1.000 1.000 1.000 rg
+164.71 155.89 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 155.89 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 164.89 Tm (Très petits, extrêmement proches du calcul.) Tj ET
+1.000 1.000 1.000 rg
+384.56 155.89 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 155.89 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 164.89 Tm (Oui) Tj ET
+1.000 1.000 1.000 rg
+42.00 116.09 122.71 39.80 re f
+0.820 0.870 0.920 RG
+42.00 116.09 122.71 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 144.29 Tm (Cache L1 / L2 / L3) Tj ET
+1.000 1.000 1.000 rg
+164.71 116.09 219.85 39.80 re f
+0.820 0.870 0.920 RG
+164.71 116.09 219.85 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 144.29 Tm (Garde des données/instructions récentes pour limiter) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 134.69 Tm (les accès plus lents. L1 est généralement la plus) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 125.09 Tm (proche et la plus rapide.) Tj ET
+1.000 1.000 1.000 rg
+384.56 116.09 168.72 39.80 re f
+0.820 0.870 0.920 RG
+384.56 116.09 168.72 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 144.29 Tm (Oui) Tj ET
+1.000 1.000 1.000 rg
+42.00 85.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 85.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 104.49 Tm (RAM) Tj ET
+1.000 1.000 1.000 rg
+164.71 85.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 85.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 104.49 Tm (Mémoire principale des programmes et données en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 94.89 Tm (cours.) Tj ET
+1.000 1.000 1.000 rg
+384.56 85.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 85.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 104.49 Tm (Oui) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 10861 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (6) Tj ET
+0.043 0.090 0.188 rg
+42.00 757.29 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 757.29 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 766.29 Tm (Niveau) Tj ET
+0.043 0.090 0.188 rg
+164.71 757.29 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 757.29 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 766.29 Tm (Caractéristiques générales) Tj ET
+0.043 0.090 0.188 rg
+384.56 757.29 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 757.29 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 766.29 Tm (Volatil ?) Tj ET
+0.950 0.970 0.985 rg
+42.00 717.49 122.71 39.80 re f
+0.820 0.870 0.920 RG
+42.00 717.49 122.71 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 745.69 Tm (SSD / disque dur) Tj ET
+0.950 0.970 0.985 rg
+164.71 717.49 219.85 39.80 re f
+0.820 0.870 0.920 RG
+164.71 717.49 219.85 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 745.69 Tm (Stockage durable des fichiers et programmes ; plus) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 736.09 Tm (grande capacité, accès généralement plus lent que la) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 726.49 Tm (RAM.) Tj ET
+0.950 0.970 0.985 rg
+384.56 717.49 168.72 39.80 re f
+0.820 0.870 0.920 RG
+384.56 717.49 168.72 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 745.69 Tm (Non) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 706.09 Tm (Les tailles et performances exactes dépendent du processeur, de la plateforme et du support.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 677.49 Tm (3.4 Types de mémoire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 668.69 Tm (RAM \(Random Access Memory\) : mémoire principale, modifiable et généralement volatile. La DRAM est utilisée pour la) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 656.49 Tm (mémoire principale de nombreux ordinateurs. La SRAM , plus rapide et plus coûteuse par bit, est couramment utilisée) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 644.29 Tm (pour les caches.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 628.09 Tm (ROM désigne historiquement une mémoire en lecture seule ; le terme est souvent utilisé de manière large pour parler de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 615.89 Tm (mémoire non volatile contenant un micrologiciel. Les formes réelles et leur possibilité de mise à jour varient : il ne faut) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 603.69 Tm (donc pas supposer que toute ROM moderne est immuable.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 574.29 Tm (3.5 Mémoire virtuelle et pagination) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 562.29 Tm (Traduction d’une adresse en mémoire) Tj ET
+0.930 0.970 0.980 rg
+42.00 507.29 159.09 47.00 re f
+0.133 0.722 0.812 rg
+42.00 552.29 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 538.29 Tm (Processus) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 524.29 Tm (Adresse virtuelle) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 203.09 531.29 m 215.09 531.29 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 535.29 m 215.09 531.29 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 527.29 m 215.09 531.29 l S
+0.930 0.970 0.980 rg
+218.09 507.29 159.09 47.00 re f
+0.133 0.722 0.812 rg
+218.09 552.29 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 225.09 538.29 Tm (Traduction) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 225.09 524.29 Tm (Table de pages) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 379.19 531.29 m 391.19 531.29 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 535.29 m 391.19 531.29 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 527.29 m 391.19 531.29 l S
+0.930 0.970 0.980 rg
+394.19 507.29 159.09 47.00 re f
+0.133 0.722 0.812 rg
+394.19 552.29 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 401.19 538.29 Tm (RAM) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 401.19 524.29 Tm (Adresse physique) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 490.49 Tm (La mémoire virtuelle donne à chaque processus un espace d’adresses abstrait. Le système d’exploitation et le) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 478.29 Tm (processeur traduisent ces adresses vers la mémoire physique. Cela aide à isoler les processus et à gérer la mémoire. Si) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 466.09 Tm (la RAM est insuffisante, le système peut déplacer certaines pages vers un fichier d’échange sur le stockage. Ce) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 453.89 Tm (mécanisme dépanne la mémoire, mais un SSD reste bien plus lent que la RAM : il ne faut pas considérer le fichier) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 441.69 Tm (d’échange comme une RAM équivalente.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 412.29 Tm (3.6 Unités de capacité) Tj ET
+0.043 0.090 0.188 rg
+42.00 391.69 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 391.69 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 400.69 Tm (Unité) Tj ET
+0.043 0.090 0.188 rg
+164.71 391.69 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 391.69 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 400.69 Tm (Signification) Tj ET
+0.043 0.090 0.188 rg
+384.56 391.69 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 391.69 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 400.69 Tm (Valeur) Tj ET
+0.950 0.970 0.985 rg
+42.00 371.09 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 371.09 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 380.09 Tm (bit \(b\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 371.09 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 371.09 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 380.09 Tm (Unité binaire, qui vaut 0 ou 1.) Tj ET
+0.950 0.970 0.985 rg
+384.56 371.09 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 371.09 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 380.09 Tm (1 bit) Tj ET
+0.950 0.970 0.985 rg
+42.00 350.49 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 350.49 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 359.49 Tm (octet \(o, byte B\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 350.49 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 350.49 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 359.49 Tm (Groupe usuel de 8 bits.) Tj ET
+0.950 0.970 0.985 rg
+384.56 350.49 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 350.49 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 359.49 Tm (1 octet = 8 bits) Tj ET
+0.950 0.970 0.985 rg
+42.00 329.89 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 329.89 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 338.89 Tm (kilo-octet \(ko\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 329.89 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 329.89 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 338.89 Tm (Préfixe décimal.) Tj ET
+0.950 0.970 0.985 rg
+384.56 329.89 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 329.89 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 338.89 Tm (1 ko = 1 000 octets) Tj ET
+0.950 0.970 0.985 rg
+42.00 309.29 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 309.29 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 318.29 Tm (kibioctet \(Kio\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 309.29 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 309.29 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 318.29 Tm (Préfixe binaire.) Tj ET
+0.950 0.970 0.985 rg
+384.56 309.29 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 309.29 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 318.29 Tm (1 Kio = 1 024 octets) Tj ET
+0.950 0.970 0.985 rg
+42.00 279.09 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 279.09 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 297.69 Tm (méga / giga-octet \(Mo / Go\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 279.09 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 279.09 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 297.69 Tm (Préfixes décimaux couramment affichés par les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 288.09 Tm (fabricants de supports.) Tj ET
+0.950 0.970 0.985 rg
+384.56 279.09 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 279.09 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 297.69 Tm (1 Mo = 1 000 000 octets ; 1 Go = 1 000 000) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 288.09 Tm (000 octets) Tj ET
+0.950 0.970 0.985 rg
+42.00 258.49 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 258.49 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 267.49 Tm (Mébio / gibioctet \(Mio / Gio\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 258.49 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 258.49 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 267.49 Tm (Préfixes binaires.) Tj ET
+0.950 0.970 0.985 rg
+384.56 258.49 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 258.49 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 267.49 Tm (1 Mio = 1 024 Kio ; 1 Gio = 1 024 Mio) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 243.49 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 230.69 Tm (La mémoire est organisée en niveaux. Les registres et caches sont rapides et petits ; la RAM accueille les tâches en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 218.49 Tm (cours ; le stockage conserve les données à long terme. La fréquence CPU seule ne suffit pas pour comparer des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 206.29 Tm (machines.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 191.49 Tm (Références du chapitre : [1], [3], [7], [10].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 173.89 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 161.09 Tm (1. La RAM est-elle un stockage durable ? 2. Que représente une fréquence de 3 GHz ? 3. Pourquoi un cache réduit-il) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 148.89 Tm (souvent le temps d’accès moyen aux données ?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 132.69 Tm (Chapitre 04 · Représentation des nombres) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 10238 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (7) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 750.89 Tm (4. Systèmes de numération) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 740.89 m 553.28 740.89 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 722.09 Tm (Un système de numération positionnel utilise une base. La valeur d’un chiffre dépend de sa position et de la puissance) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 709.89 Tm (de la base associée.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 680.49 Tm (4.1 Bases décimale, binaire et hexadécimale) Tj ET
+0.043 0.090 0.188 rg
+42.00 659.89 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 659.89 112.48 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 46.50 669.49 Tm (Système) Tj ET
+0.043 0.090 0.188 rg
+154.48 659.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 659.89 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 158.98 669.49 Tm (Base) Tj ET
+0.043 0.090 0.188 rg
+287.41 659.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 659.89 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 291.91 669.49 Tm (Chiffres disponibles) Tj ET
+0.043 0.090 0.188 rg
+420.35 659.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 659.89 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 424.85 669.49 Tm (Usage courant) Tj ET
+1.000 1.000 1.000 rg
+42.00 639.29 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 639.29 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 648.89 Tm (Décimal) Tj ET
+1.000 1.000 1.000 rg
+154.48 639.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 639.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 648.89 Tm (10) Tj ET
+1.000 1.000 1.000 rg
+287.41 639.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 639.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 648.89 Tm (0 à 9) Tj ET
+1.000 1.000 1.000 rg
+420.35 639.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 639.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 648.89 Tm (Écriture habituelle des nombres.) Tj ET
+1.000 1.000 1.000 rg
+42.00 599.49 112.48 39.80 re f
+0.820 0.870 0.920 RG
+42.00 599.49 112.48 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 628.29 Tm (Binaire) Tj ET
+1.000 1.000 1.000 rg
+154.48 599.49 132.93 39.80 re f
+0.820 0.870 0.920 RG
+154.48 599.49 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 628.29 Tm (2) Tj ET
+1.000 1.000 1.000 rg
+287.41 599.49 132.93 39.80 re f
+0.820 0.870 0.920 RG
+287.41 599.49 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 628.29 Tm (0 et 1) Tj ET
+1.000 1.000 1.000 rg
+420.35 599.49 132.93 39.80 re f
+0.820 0.870 0.920 RG
+420.35 599.49 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 628.29 Tm (Représentation élémentaire des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 618.69 Tm (valeurs dans les circuits) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 609.09 Tm (numériques.) Tj ET
+1.000 1.000 1.000 rg
+42.00 559.69 112.48 39.80 re f
+0.820 0.870 0.920 RG
+42.00 559.69 112.48 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 588.49 Tm (Hexadécimal) Tj ET
+1.000 1.000 1.000 rg
+154.48 559.69 132.93 39.80 re f
+0.820 0.870 0.920 RG
+154.48 559.69 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 588.49 Tm (16) Tj ET
+1.000 1.000 1.000 rg
+287.41 559.69 132.93 39.80 re f
+0.820 0.870 0.920 RG
+287.41 559.69 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 588.49 Tm (0 à 9, puis A à F) Tj ET
+1.000 1.000 1.000 rg
+420.35 559.69 132.93 39.80 re f
+0.820 0.870 0.920 RG
+420.35 559.69 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 588.49 Tm (Écriture plus compacte des suites) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 578.89 Tm (binaires, adresses et couleurs) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 569.29 Tm (numériques.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 546.89 Tm (En hexadécimal, A = 10 , B = 11 , C = 12 , D = 13 , E = 14 et F = 15 . On ajoute parfois un préfixe 0x pour indiquer qu’un) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 534.69 Tm (nombre est écrit en base 16, par exemple 0x2D.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 505.29 Tm (4.2 Écriture positionnelle) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 496.49 Tm (\(dn … d \(base 2\) d \(base 1\) d \(base 0\)\)b = Somme di × bi) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 480.29 Tm (Chaque chiffre est multiplié par une puissance de la base. En décimal, 347 = 3 × 10^2 + 4 × 10^1 + 7 × 10^0. En binaire,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 468.09 Tm (\(10110\) \(base 2\) = 1 × 2^4 + 0 × 2^3 + 1 × 2^2 + 1 × 2^1 + 0 × 2^0 = 22 en décimal.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 438.69 Tm (4.3 Convertir du binaire au décimal) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 429.89 Tm (Écrivez les puissances de 2 en partant de la droite, de 2^0. Additionnez les puissances qui se trouvent sous un chiffre 1.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 411.49 Tm (Exemple : \(110101\) \(base 2\)) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 398.69 Tm (Positions : 5, 4, 3, 2, 1, 0. \(110101\) \(base 2\) = 1×2^5 + 1×2^4 + 0×2^3 + 1×2^2 + 0×2^1 + 1×2^0 = 32 + 16 + 4 + 1 = 53 .) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 369.29 Tm (4.4 Convertir du décimal au binaire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 360.49 Tm (Divisez successivement le nombre par 2. Notez les restes puis lisez-les du dernier au premier.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 342.09 Tm (Exemple : convertir 45 \(base 10\)) Tj ET
+0.043 0.090 0.188 rg
+42.00 317.49 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 317.49 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 326.49 Tm (Division) Tj ET
+0.043 0.090 0.188 rg
+164.71 317.49 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 317.49 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 326.49 Tm (Quotient) Tj ET
+0.043 0.090 0.188 rg
+384.56 317.49 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 317.49 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 326.49 Tm (Reste) Tj ET
+1.000 1.000 1.000 rg
+42.00 296.89 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 296.89 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 305.89 Tm (45 ÷ 2) Tj ET
+1.000 1.000 1.000 rg
+164.71 296.89 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 296.89 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 305.89 Tm (22) Tj ET
+1.000 1.000 1.000 rg
+384.56 296.89 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 296.89 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 305.89 Tm (1) Tj ET
+1.000 1.000 1.000 rg
+42.00 276.29 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 276.29 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 285.29 Tm (22 ÷ 2) Tj ET
+1.000 1.000 1.000 rg
+164.71 276.29 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 276.29 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 285.29 Tm (11) Tj ET
+1.000 1.000 1.000 rg
+384.56 276.29 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 276.29 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 285.29 Tm (0) Tj ET
+1.000 1.000 1.000 rg
+42.00 255.69 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 255.69 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 264.69 Tm (11 ÷ 2) Tj ET
+1.000 1.000 1.000 rg
+164.71 255.69 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 255.69 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 264.69 Tm (5) Tj ET
+1.000 1.000 1.000 rg
+384.56 255.69 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 255.69 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 264.69 Tm (1) Tj ET
+1.000 1.000 1.000 rg
+42.00 235.09 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 235.09 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 244.09 Tm (5 ÷ 2) Tj ET
+1.000 1.000 1.000 rg
+164.71 235.09 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 235.09 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 244.09 Tm (2) Tj ET
+1.000 1.000 1.000 rg
+384.56 235.09 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 235.09 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 244.09 Tm (1) Tj ET
+1.000 1.000 1.000 rg
+42.00 214.49 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 214.49 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 223.49 Tm (2 ÷ 2) Tj ET
+1.000 1.000 1.000 rg
+164.71 214.49 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 214.49 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 223.49 Tm (1) Tj ET
+1.000 1.000 1.000 rg
+384.56 214.49 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 214.49 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 223.49 Tm (0) Tj ET
+1.000 1.000 1.000 rg
+42.00 193.89 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 193.89 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 202.89 Tm (1 ÷ 2) Tj ET
+1.000 1.000 1.000 rg
+164.71 193.89 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 193.89 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 202.89 Tm (0) Tj ET
+1.000 1.000 1.000 rg
+384.56 193.89 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 193.89 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 202.89 Tm (1) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 181.09 Tm (Lecture des restes de bas en haut : 45 \(base 10\) = 101101 \(base 2\) . Vérification : 32 + 8 + 4 + 1 = 45.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 12229 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (8) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 755.89 Tm (4.5 Convertir du binaire en hexadécimal) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 743.89 Tm (Conversion du binaire vers l’hexadécimal) Tj ET
+0.930 0.970 0.980 rg
+42.00 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+42.00 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 719.89 Tm (101101) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 705.89 Tm (Binaire de départ) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 159.07 712.89 m 171.07 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 716.89 m 171.07 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 708.89 m 171.07 712.89 l S
+0.930 0.970 0.980 rg
+174.07 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+174.07 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 181.07 719.89 Tm (0010 | 1101) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 181.07 705.89 Tm (Groupes de 4 bits) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 291.14 712.89 m 303.14 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 716.89 m 303.14 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 708.89 m 303.14 712.89 l S
+0.930 0.970 0.980 rg
+306.14 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+306.14 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 313.14 719.89 Tm (2 | D) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 313.14 705.89 Tm (Un chiffre par groupe) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 423.21 712.89 m 435.21 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 716.89 m 435.21 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 708.89 m 435.21 712.89 l S
+0.930 0.970 0.980 rg
+438.21 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+438.21 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 445.21 719.89 Tm (2D) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 445.21 705.89 Tm (Résultat en base 16) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 672.09 Tm (Regroupez les bits par paquets de quatre en partant de la droite. Ajoutez des zéros à gauche si nécessaire. Chaque) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 659.89 Tm (paquet correspond à un chiffre hexadécimal.) Tj ET
+0.043 0.090 0.188 rg
+42.00 631.89 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 631.89 112.48 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 46.50 641.49 Tm (Binaire) Tj ET
+0.043 0.090 0.188 rg
+154.48 631.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 631.89 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 158.98 641.49 Tm (Hexadécimal) Tj ET
+0.043 0.090 0.188 rg
+287.41 631.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 631.89 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 291.91 641.49 Tm (Binaire) Tj ET
+0.043 0.090 0.188 rg
+420.35 631.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 631.89 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 424.85 641.49 Tm (Hexadécimal) Tj ET
+0.950 0.970 0.985 rg
+42.00 611.29 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 611.29 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 620.89 Tm (0000) Tj ET
+0.950 0.970 0.985 rg
+154.48 611.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 611.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 620.89 Tm (0) Tj ET
+0.950 0.970 0.985 rg
+287.41 611.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 611.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 620.89 Tm (1000) Tj ET
+0.950 0.970 0.985 rg
+420.35 611.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 611.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 620.89 Tm (8) Tj ET
+0.950 0.970 0.985 rg
+42.00 590.69 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 590.69 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 600.29 Tm (0001) Tj ET
+0.950 0.970 0.985 rg
+154.48 590.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 590.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 600.29 Tm (1) Tj ET
+0.950 0.970 0.985 rg
+287.41 590.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 590.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 600.29 Tm (1001) Tj ET
+0.950 0.970 0.985 rg
+420.35 590.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 590.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 600.29 Tm (9) Tj ET
+0.950 0.970 0.985 rg
+42.00 570.09 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 570.09 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 579.69 Tm (0010) Tj ET
+0.950 0.970 0.985 rg
+154.48 570.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 570.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 579.69 Tm (2) Tj ET
+0.950 0.970 0.985 rg
+287.41 570.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 570.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 579.69 Tm (1010) Tj ET
+0.950 0.970 0.985 rg
+420.35 570.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 570.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 579.69 Tm (A) Tj ET
+0.950 0.970 0.985 rg
+42.00 549.49 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 549.49 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 559.09 Tm (0011) Tj ET
+0.950 0.970 0.985 rg
+154.48 549.49 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 549.49 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 559.09 Tm (3) Tj ET
+0.950 0.970 0.985 rg
+287.41 549.49 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 549.49 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 559.09 Tm (1011) Tj ET
+0.950 0.970 0.985 rg
+420.35 549.49 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 549.49 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 559.09 Tm (B) Tj ET
+0.950 0.970 0.985 rg
+42.00 528.89 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 528.89 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 538.49 Tm (0100) Tj ET
+0.950 0.970 0.985 rg
+154.48 528.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 528.89 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 538.49 Tm (4) Tj ET
+0.950 0.970 0.985 rg
+287.41 528.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 528.89 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 538.49 Tm (1100) Tj ET
+0.950 0.970 0.985 rg
+420.35 528.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 528.89 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 538.49 Tm (C) Tj ET
+0.950 0.970 0.985 rg
+42.00 508.29 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 508.29 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 517.89 Tm (0101) Tj ET
+0.950 0.970 0.985 rg
+154.48 508.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 508.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 517.89 Tm (5) Tj ET
+0.950 0.970 0.985 rg
+287.41 508.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 508.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 517.89 Tm (1101) Tj ET
+0.950 0.970 0.985 rg
+420.35 508.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 508.29 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 517.89 Tm (D) Tj ET
+0.950 0.970 0.985 rg
+42.00 487.69 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 487.69 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 497.29 Tm (0110) Tj ET
+0.950 0.970 0.985 rg
+154.48 487.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 487.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 497.29 Tm (6) Tj ET
+0.950 0.970 0.985 rg
+287.41 487.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 487.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 497.29 Tm (1110) Tj ET
+0.950 0.970 0.985 rg
+420.35 487.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 487.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 497.29 Tm (E) Tj ET
+0.950 0.970 0.985 rg
+42.00 467.09 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 467.09 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 476.69 Tm (0111) Tj ET
+0.950 0.970 0.985 rg
+154.48 467.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 467.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 476.69 Tm (7) Tj ET
+0.950 0.970 0.985 rg
+287.41 467.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 467.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 476.69 Tm (1111) Tj ET
+0.950 0.970 0.985 rg
+420.35 467.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 467.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 476.69 Tm (F) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 452.09 Tm (Exemple : \(101101\) \(base 2\)) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 439.29 Tm (Complétez à gauche et groupez : 0010 1101 . 0010 vaut 2 et 1101 vaut D. Donc \(101101\) \(base 2\) = \(2D\) \(base 16\) .) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 409.89 Tm (4.6 Convertir de l’hexadécimal au décimal) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 401.09 Tm (Remplacez chaque chiffre par sa valeur, puis utilisez les puissances de 16.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 384.89 Tm (\(2AF\) \(base 16\) = 2×16^2 + 10×16^1 + 15×16^0 = 512 + 160 + 15 = 687 \(base 10\)) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 355.49 Tm (4.7 Combien de valeurs sur n bits ?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 346.69 Tm (Avec n bits , il existe 2^n combinaisons possibles. Pour un entier non signé, la plage va de 0 à 2^n – 1. Ainsi, 8 bits) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 334.49 Tm (représentent 256 valeurs possibles, de 0 à 255.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 316.09 Tm (Erreurs fréquentes) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 303.19 Tm (- Lire les restes de division dans le mauvais sens : le résultat se lit du dernier reste au premier.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 287.19 Tm (- Confondre le nombre de valeurs et la valeur maximale : 8 bits donnent 256 valeurs, mais le maximum non signé est) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 275.19 Tm (255.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 259.19 Tm (- Oublier que A à F représentent 10 à 15 en base 16.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 241.09 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 228.29 Tm (Un même nombre peut s’écrire dans plusieurs bases. La base doit être indiquée ou déduite du contexte. L’hexadécimal) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 216.09 Tm (est pratique car un chiffre hexadécimal correspond exactement à quatre bits.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 201.29 Tm (Références du chapitre : [2].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 183.69 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 170.89 Tm (Convertissez : 29 \(base 10\) en binaire ; 100110 \(base 2\) en décimal ; 7B \(base 16\) en décimal ; 11101010 \(base 2\) en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 158.69 Tm (hexadécimal.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 142.49 Tm (Chapitre 05 · Texte et représentation) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 108.09 Tm (5. Codage des caractères : ASCII et Unicode) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 98.09 m 553.28 98.09 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 79.29 Tm (Pour enregistrer du texte, les systèmes doivent s’accorder sur la correspondance entre caractères, nombres et octets.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 12849 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (9) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 755.89 Tm (5.1 Pourquoi coder les caractères ?) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 743.89 Tm (Du caractère aux octets) Tj ET
+0.930 0.970 0.980 rg
+42.00 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+42.00 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 719.89 Tm (Caractère) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 705.89 Tm (La lettre « é ») Tj ET
+0.133 0.722 0.812 RG
+1.20 w 203.09 712.89 m 215.09 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 716.89 m 215.09 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 708.89 m 215.09 712.89 l S
+0.930 0.970 0.980 rg
+218.09 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+218.09 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 225.09 719.89 Tm (Unicode) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 225.09 705.89 Tm (Point de code U+00E9) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 379.19 712.89 m 391.19 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 716.89 m 391.19 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 708.89 m 391.19 712.89 l S
+0.930 0.970 0.980 rg
+394.19 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+394.19 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 401.19 719.89 Tm (UTF-8) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 401.19 705.89 Tm (Octets C3 A9) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 672.09 Tm (Un ordinateur manipule des valeurs binaires. Pour représenter une lettre, il faut donc une convention commune : un jeu) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 659.89 Tm (de caractères associe un nombre à chaque caractère, puis un encodage précise comment ce nombre est représenté sous) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 647.69 Tm (forme d’octets.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 629.29 Tm (Trois notions à distinguer) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 616.49 Tm (Caractère : unité de texte, par exemple « A ». Point de code : numéro attribué à un caractère dans un jeu tel qu’Unicode,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 604.29 Tm (par exemple U+0041 pour « A ». Encodage : règle transformant le point de code en unités binaires, par exemple UTF-8 ou) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 592.09 Tm (UTF-16.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 562.69 Tm (5.2 ASCII) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 553.89 Tm (ASCII \(American Standard Code for Information Interchange\) est un standard historique de codage sur 7 bits : il permet) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 541.69 Tm (128 valeurs, de 0 à 127. Il contient des lettres latines sans accents, des chiffres, des signes de ponctuation et des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 529.49 Tm (caractères de contrôle tels que retour à la ligne. Dans un octet, les valeurs ASCII utilisent les sept bits de poids faible, le) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 517.29 Tm (bit supérieur étant nul selon la représentation historique décrite dans le RFC 20.) Tj ET
+0.043 0.090 0.188 rg
+42.00 489.29 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 489.29 112.48 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 46.50 498.89 Tm (Caractère) Tj ET
+0.043 0.090 0.188 rg
+154.48 489.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 489.29 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 158.98 498.89 Tm (Décimal) Tj ET
+0.043 0.090 0.188 rg
+287.41 489.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 489.29 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 291.91 498.89 Tm (Hexadécimal) Tj ET
+0.043 0.090 0.188 rg
+420.35 489.29 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 489.29 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 424.85 498.89 Tm (Binaire sur 8 bits) Tj ET
+1.000 1.000 1.000 rg
+42.00 468.69 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 468.69 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 478.29 Tm (A majuscule) Tj ET
+1.000 1.000 1.000 rg
+154.48 468.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 468.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 478.29 Tm (65) Tj ET
+1.000 1.000 1.000 rg
+287.41 468.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 468.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 478.29 Tm (41) Tj ET
+1.000 1.000 1.000 rg
+420.35 468.69 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 468.69 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 478.29 Tm (01000001) Tj ET
+1.000 1.000 1.000 rg
+42.00 448.09 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 448.09 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 457.69 Tm (a minuscule) Tj ET
+1.000 1.000 1.000 rg
+154.48 448.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 448.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 457.69 Tm (97) Tj ET
+1.000 1.000 1.000 rg
+287.41 448.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 448.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 457.69 Tm (61) Tj ET
+1.000 1.000 1.000 rg
+420.35 448.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 448.09 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 457.69 Tm (01100001) Tj ET
+1.000 1.000 1.000 rg
+42.00 427.49 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 427.49 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 437.09 Tm (0) Tj ET
+1.000 1.000 1.000 rg
+154.48 427.49 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 427.49 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 437.09 Tm (48) Tj ET
+1.000 1.000 1.000 rg
+287.41 427.49 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 427.49 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 437.09 Tm (30) Tj ET
+1.000 1.000 1.000 rg
+420.35 427.49 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 427.49 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 437.09 Tm (00110000) Tj ET
+1.000 1.000 1.000 rg
+42.00 406.89 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 406.89 112.48 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 416.49 Tm (espace) Tj ET
+1.000 1.000 1.000 rg
+154.48 406.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 406.89 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 416.49 Tm (32) Tj ET
+1.000 1.000 1.000 rg
+287.41 406.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 406.89 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 416.49 Tm (20) Tj ET
+1.000 1.000 1.000 rg
+420.35 406.89 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 406.89 132.93 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 416.49 Tm (00100000) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 394.09 Tm (ASCII ne couvre pas à lui seul les lettres accentuées du français, l’alphabet arabe ni la plupart des écritures du monde.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 381.89 Tm (Les anciens « ASCII étendus » ne constituent pas un unique standard universel : plusieurs pages de codes attribuaient) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 369.69 Tm (différemment les valeurs au-delà de 127.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 340.29 Tm (5.3 Unicode : un répertoire universel) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 331.49 Tm (Unicode attribue des points de code à un large répertoire de caractères. Les points de code s’écrivent sous la forme U+) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 319.29 Tm (suivie de chiffres hexadécimaux : « A » est U+0041, « é » est U+00E9, et « mîm » est U+0645. Unicode définit l’identité des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 307.09 Tm (caractères ; il ne faut pas le confondre avec un encodage précis des octets.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 277.69 Tm (5.4 UTF-8, UTF-16 et UTF-32) Tj ET
+0.043 0.090 0.188 rg
+42.00 257.09 112.48 20.60 re f
+0.820 0.870 0.920 RG
+42.00 257.09 112.48 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 46.50 266.69 Tm (Encodage) Tj ET
+0.043 0.090 0.188 rg
+154.48 257.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+154.48 257.09 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 158.98 266.69 Tm (Unité de base) Tj ET
+0.043 0.090 0.188 rg
+287.41 257.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+287.41 257.09 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 291.91 266.69 Tm (Représentation générale) Tj ET
+0.043 0.090 0.188 rg
+420.35 257.09 132.93 20.60 re f
+0.820 0.870 0.920 RG
+420.35 257.09 132.93 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 1 0 0 1 424.85 266.69 Tm (À connaître) Tj ET
+1.000 1.000 1.000 rg
+42.00 217.29 112.48 39.80 re f
+0.820 0.870 0.920 RG
+42.00 217.29 112.48 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 246.09 Tm (UTF-8) Tj ET
+1.000 1.000 1.000 rg
+154.48 217.29 132.93 39.80 re f
+0.820 0.870 0.920 RG
+154.48 217.29 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 246.09 Tm (Octet) Tj ET
+1.000 1.000 1.000 rg
+287.41 217.29 132.93 39.80 re f
+0.820 0.870 0.920 RG
+287.41 217.29 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 246.09 Tm (1 à 4 octets par point de code.) Tj ET
+1.000 1.000 1.000 rg
+420.35 217.29 132.93 39.80 re f
+0.820 0.870 0.920 RG
+420.35 217.29 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 246.09 Tm (Les caractères ASCII gardent leur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 236.49 Tm (valeur en UTF-8 ; très utilisé sur le) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 226.89 Tm (Web.) Tj ET
+1.000 1.000 1.000 rg
+42.00 187.09 112.48 30.20 re f
+0.820 0.870 0.920 RG
+42.00 187.09 112.48 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 206.29 Tm (UTF-16) Tj ET
+1.000 1.000 1.000 rg
+154.48 187.09 132.93 30.20 re f
+0.820 0.870 0.920 RG
+154.48 187.09 132.93 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 206.29 Tm (Mot de 16 bits) Tj ET
+1.000 1.000 1.000 rg
+287.41 187.09 132.93 30.20 re f
+0.820 0.870 0.920 RG
+287.41 187.09 132.93 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 206.29 Tm (1 ou 2 unités de 16 bits par point) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 196.69 Tm (de code.) Tj ET
+1.000 1.000 1.000 rg
+420.35 187.09 132.93 30.20 re f
+0.820 0.870 0.920 RG
+420.35 187.09 132.93 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 206.29 Tm (Certains caractères nécessitent) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 196.69 Tm (une paire de substitution.) Tj ET
+1.000 1.000 1.000 rg
+42.00 147.29 112.48 39.80 re f
+0.820 0.870 0.920 RG
+42.00 147.29 112.48 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 46.50 176.09 Tm (UTF-32) Tj ET
+1.000 1.000 1.000 rg
+154.48 147.29 132.93 39.80 re f
+0.820 0.870 0.920 RG
+154.48 147.29 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 158.98 176.09 Tm (Unité de 32 bits) Tj ET
+1.000 1.000 1.000 rg
+287.41 147.29 132.93 39.80 re f
+0.820 0.870 0.920 RG
+287.41 147.29 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 176.09 Tm (Une unité de 32 bits par point de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 291.91 166.49 Tm (code.) Tj ET
+1.000 1.000 1.000 rg
+420.35 147.29 132.93 39.80 re f
+0.820 0.870 0.920 RG
+420.35 147.29 132.93 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 176.09 Tm (Large et simple à indexer par) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 166.49 Tm (unité, mais souvent plus) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.00 Tf 1 0 0 1 424.85 156.89 Tm (volumineux.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 132.29 Tm (Exemples UTF-8) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 119.49 Tm (A \(U+0041\) -> octet 41 en hexadécimal. é \(U+00E9\) -> octets C3 A9. mîm \(U+0645\) -> octets D9 85. La longueur en octets) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 107.29 Tm (varie donc selon le caractère. Le nombre de caractères n’est pas toujours égal au nombre d’octets.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 77.89 Tm (5.5 Comprendre les caractères illisibles) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 9367 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (10) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 769.09 Tm (Un texte peut s’afficher sous la forme de symboles incorrects si les octets sont interprétés avec un encodage différent de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 756.89 Tm (celui utilisé lors de l’enregistrement. Par exemple, des octets UTF-8 lus comme une ancienne page de codes produisent) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 744.69 Tm (souvent du « mojibake ». La solution consiste à identifier ou déclarer correctement l’encodage, souvent UTF-8 pour les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 732.49 Tm (fichiers et documents Web actuels.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 714.09 Tm (Piège de QCM) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 701.29 Tm (Unicode n’est pas synonyme de UTF-8. Unicode attribue les points de code ; UTF-8, UTF-16 et UTF-32 sont des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 689.09 Tm (encodages capables de représenter les points de code Unicode selon des règles différentes.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 670.69 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 657.89 Tm (ASCII est un ancien codage sur 7 bits. Unicode fournit un répertoire de caractères et des points de code. UTF-8/16/32) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 645.69 Tm (déterminent leur représentation binaire. Lors d’un échange de texte, l’encodage doit être cohérent.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 630.89 Tm (Références du chapitre : [2], [4], [5], [6].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 613.29 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 600.49 Tm (1. Combien de valeurs permet le code ASCII standard sur 7 bits ? 2. Quelle différence y a-t-il entre U+00E9 et l’encodage) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 588.29 Tm (UTF-8 de « é » ? 3. Pourquoi les caractères accentués peuvent-ils devenir illisibles après transfert d’un fichier ?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 572.09 Tm (Chapitre 06 · Les couches logicielles) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 537.69 Tm (6. Logiciels et systèmes d’exploitation) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 527.69 m 553.28 527.69 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 508.89 Tm (Le logiciel fournit les instructions ; le système d’exploitation organise l’utilisation du matériel et sert d’intermédiaire aux) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 496.69 Tm (applications.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 467.29 Tm (6.1 Catégories de logiciels) Tj ET
+0.043 0.090 0.188 rg
+42.00 446.69 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 446.69 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 455.69 Tm (Catégorie) Tj ET
+0.043 0.090 0.188 rg
+164.71 446.69 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 446.69 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 455.69 Tm (Rôle) Tj ET
+0.043 0.090 0.188 rg
+384.56 446.69 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 446.69 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 455.69 Tm (Exemples) Tj ET
+0.950 0.970 0.985 rg
+42.00 426.09 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 426.09 122.71 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 435.09 Tm (Logiciel système) Tj ET
+0.950 0.970 0.985 rg
+164.71 426.09 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 426.09 219.85 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 435.09 Tm (Fait fonctionner l’ordinateur et gère ses ressources.) Tj ET
+0.950 0.970 0.985 rg
+384.56 426.09 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 426.09 168.72 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 435.09 Tm (Windows, GNU/Linux, macOS, Android.) Tj ET
+0.950 0.970 0.985 rg
+42.00 395.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 395.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 414.49 Tm (Logiciel applicatif) Tj ET
+0.950 0.970 0.985 rg
+164.71 395.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 395.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 414.49 Tm (Aide l’utilisateur à accomplir une tâche.) Tj ET
+0.950 0.970 0.985 rg
+384.56 395.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 395.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 414.49 Tm (Navigateur, traitement de texte, logiciel) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 404.89 Tm (de gestion.) Tj ET
+0.950 0.970 0.985 rg
+42.00 365.69 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 365.69 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 384.29 Tm (Utilitaire) Tj ET
+0.950 0.970 0.985 rg
+164.71 365.69 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 365.69 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 384.29 Tm (Assure une tâche de maintenance, de gestion ou de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 374.69 Tm (protection.) Tj ET
+0.950 0.970 0.985 rg
+384.56 365.69 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 365.69 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 384.29 Tm (Outil de sauvegarde, gestionnaire) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 374.69 Tm (d’archives, antivirus.) Tj ET
+0.950 0.970 0.985 rg
+42.00 335.49 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 335.49 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 354.09 Tm (Pilote \(driver\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 335.49 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 335.49 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 354.09 Tm (Permet au système d’exploitation de communiquer) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 344.49 Tm (avec un matériel donné.) Tj ET
+0.950 0.970 0.985 rg
+384.56 335.49 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 335.49 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 354.09 Tm (Pilote d’imprimante ou de carte) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 344.49 Tm (graphique.) Tj ET
+0.950 0.970 0.985 rg
+42.00 305.29 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 305.29 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 323.89 Tm (Micrologiciel \(firmware\)) Tj ET
+0.950 0.970 0.985 rg
+164.71 305.29 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 305.29 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 323.89 Tm (Logiciel de bas niveau stocké dans un appareil et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 314.29 Tm (utilisé pour son initialisation ou son contrôle.) Tj ET
+0.950 0.970 0.985 rg
+384.56 305.29 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 305.29 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 323.89 Tm (UEFI d’un PC, logiciel interne d’un) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 314.29 Tm (routeur.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 279.29 Tm (6.2 Rôle du système d’exploitation) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 270.49 Tm (Le système d’exploitation \(SE / OS\) fournit un environnement commun aux applications et gère les ressources de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 258.29 Tm (l’ordinateur. Ses responsabilités principales comprennent :) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 241.99 Tm (- Gestion des processus : lancer, suspendre, planifier et terminer les programmes en cours d’exécution.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 225.99 Tm (- Gestion de la mémoire : attribuer et protéger les zones de mémoire utilisées par les processus.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 209.99 Tm (- Gestion des fichiers : organiser les fichiers et répertoires, contrôler leur accès et communiquer avec les systèmes de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 197.99 Tm (fichiers.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 181.99 Tm (- Gestion des périphériques et des entrées/sorties : coordonner l’accès au clavier, au stockage, à l’écran, au réseau et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 169.99 Tm (à d’autres matériels.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 153.99 Tm (- Sécurité et comptes : authentifier les utilisateurs, appliquer des autorisations et séparer certaines activités.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 137.99 Tm (- Interface utilisateur : permettre les interactions par interface graphique, ligne de commande ou interfaces de) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 125.99 Tm (programmation.) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 10208 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (11) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 755.89 Tm (6.3 Noyau et interface) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 743.89 Tm (Comment une application accède au matériel) Tj ET
+0.930 0.970 0.980 rg
+42.00 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+42.00 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 719.89 Tm (Application) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 705.89 Tm (Demande une lecture) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 159.07 712.89 m 171.07 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 716.89 m 171.07 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 167.07 708.89 m 171.07 712.89 l S
+0.930 0.970 0.980 rg
+174.07 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+174.07 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 181.07 719.89 Tm (Noyau) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 181.07 705.89 Tm (Traite l’appel système) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 291.14 712.89 m 303.14 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 716.89 m 303.14 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 299.14 708.89 m 303.14 712.89 l S
+0.930 0.970 0.980 rg
+306.14 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+306.14 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 313.14 719.89 Tm (Pilote) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 313.14 705.89 Tm (Communique avec le SSD) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 423.21 712.89 m 435.21 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 716.89 m 435.21 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 431.21 708.89 m 435.21 712.89 l S
+0.930 0.970 0.980 rg
+438.21 688.89 115.07 47.00 re f
+0.133 0.722 0.812 rg
+438.21 733.89 115.07 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 445.21 719.89 Tm (SSD) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 445.21 705.89 Tm (Fournit les données) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 672.09 Tm (Le noyau \(kernel\) est la partie centrale qui coordonne notamment les processus, la mémoire, les périphériques et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 659.89 Tm (certains accès privilégiés. L’utilisateur interagit généralement par une interface graphique \(fenêtres, menus, icônes\) ou) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 647.69 Tm (une interface en ligne de commande \(shell\). Une application peut demander des services au système par des interfaces) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 635.49 Tm (de programmation ou appels système.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 619.29 Tm (Utilisateur Demande une action) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 603.09 Tm (Application Traduit le besoin en opérations) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 586.89 Tm (Système d’exploitation Coordonne l’accès aux ressources) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 570.69 Tm (Matériel Exécute, lit, affiche ou transmet) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 541.29 Tm (6.4 Processus et partage des ressources) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 532.49 Tm (Un programme est un ensemble d’instructions conservé sous forme de fichier. Un processus est un programme en cours) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 520.29 Tm (d’exécution, avec son état et les ressources que le système lui attribue. Plusieurs processus peuvent sembler s’exécuter) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 508.09 Tm (simultanément : sur un seul cœur, le système alterne rapidement entre eux ; sur plusieurs cœurs, certaines tâches) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 495.89 Tm (peuvent effectivement s’exécuter en parallèle.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 466.49 Tm (6.5 Grandes familles de systèmes) Tj ET
+0.043 0.090 0.188 rg
+42.00 445.89 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 445.89 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 454.89 Tm (Famille) Tj ET
+0.043 0.090 0.188 rg
+164.71 445.89 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 445.89 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 454.89 Tm (Exemples d’usage) Tj ET
+0.043 0.090 0.188 rg
+384.56 445.89 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 445.89 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 454.89 Tm (Caractéristiques fréquentes) Tj ET
+1.000 1.000 1.000 rg
+42.00 406.09 122.71 39.80 re f
+0.820 0.870 0.920 RG
+42.00 406.09 122.71 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 434.29 Tm (Ordinateur personnel) Tj ET
+1.000 1.000 1.000 rg
+164.71 406.09 219.85 39.80 re f
+0.820 0.870 0.920 RG
+164.71 406.09 219.85 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 434.29 Tm (Windows, macOS, distributions Linux.) Tj ET
+1.000 1.000 1.000 rg
+384.56 406.09 168.72 39.80 re f
+0.820 0.870 0.920 RG
+384.56 406.09 168.72 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 434.29 Tm (Interface interactive, applications) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 424.69 Tm (variées, gestion multi-utilisateur ou) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 415.09 Tm (multitâche.) Tj ET
+1.000 1.000 1.000 rg
+42.00 375.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 375.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 394.49 Tm (Serveur) Tj ET
+1.000 1.000 1.000 rg
+164.71 375.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 375.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 394.49 Tm (GNU/Linux Server, Windows Server.) Tj ET
+1.000 1.000 1.000 rg
+384.56 375.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 375.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 394.49 Tm (Services réseau, comptes, stockage,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 384.89 Tm (gestion à distance et disponibilité.) Tj ET
+1.000 1.000 1.000 rg
+42.00 345.69 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 345.69 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 364.29 Tm (Mobile) Tj ET
+1.000 1.000 1.000 rg
+164.71 345.69 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 345.69 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 364.29 Tm (Android, iOS.) Tj ET
+1.000 1.000 1.000 rg
+384.56 345.69 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 345.69 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 364.29 Tm (Énergie limitée, écran tactile, capteurs et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 354.69 Tm (applications mobiles.) Tj ET
+1.000 1.000 1.000 rg
+42.00 315.49 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 315.49 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 334.09 Tm (Embarqué / temps réel) Tj ET
+1.000 1.000 1.000 rg
+164.71 315.49 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 315.49 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 334.09 Tm (Équipement industriel, automobile, appareil spécialisé.) Tj ET
+1.000 1.000 1.000 rg
+384.56 315.49 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 315.49 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 334.09 Tm (Fonctions ciblées ; un système temps) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 324.49 Tm (réel vise des délais de réponse définis.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 289.49 Tm (6.6 Logiciels libres et propriétaires) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 280.69 Tm (Un logiciel propriétaire est distribué sous des conditions définies par son éditeur. Un logiciel libre / open source est) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 268.49 Tm (accompagné d’une licence qui accorde certains droits d’utilisation, d’étude, de modification et de redistribution. « Libre ») Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 256.29 Tm (ne signifie pas nécessairement « sans coût » : il faut lire la licence applicable et respecter ses conditions.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 237.89 Tm (À ne pas confondre) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 225.09 Tm (Un système d’exploitation n’est pas une application comme un traitement de texte. Il fournit les services de base dont les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 212.89 Tm (applications ont besoin. Un navigateur est une application qui s’exécute au-dessus du système d’exploitation.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 194.49 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 181.69 Tm (Le système d’exploitation gère les ressources et offre des services aux programmes. Le programme est un fichier) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 169.49 Tm (d’instructions ; le processus est son exécution. Pilotes, utilitaires et micrologiciels remplissent des rôles) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 157.29 Tm (complémentaires.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 142.49 Tm (Références du chapitre : [3], [11].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 124.89 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 112.09 Tm (1. Quelle différence entre un programme et un processus ? 2. Citez trois fonctions d’un système d’exploitation. 3. À) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 99.89 Tm (quelle catégorie appartiennent un pilote d’imprimante et un navigateur Web ?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 83.69 Tm (Chapitre 07 · Organisation des données) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 10257 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (12) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 750.89 Tm (7. Fichiers et formats de données) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 740.89 m 553.28 740.89 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 722.09 Tm (Un fichier est une unité nommée de données. Son format définit comment ces données sont structurées et interprétées) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 709.89 Tm (par les logiciels.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 680.49 Tm (7.1 Fichier, répertoire, nom et chemin) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 671.69 Tm (Un fichier est un ensemble de données enregistré sous un nom. Un répertoire \(dossier\) organise des fichiers et d’autres) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 659.49 Tm (répertoires. Le chemin indique leur emplacement dans une hiérarchie, par exemple) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 647.29 Tm (C:\\Users\\Youssef\\Documents\\cours.pdf sous Windows ou /home/youssef/Documents/cours.pdf sous Linux.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 631.09 Tm (Un nom de fichier comporte généralement un nom de base et une extension séparés par un point : rapport.pdf.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 618.89 Tm (L’extension est une convention utile pour l’utilisateur et le système. À elle seule, elle ne garantit pas que le contenu du) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 606.69 Tm (fichier correspond au format annoncé.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 577.29 Tm (7.2 Format : structure et interprétation) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 568.49 Tm (Un format de fichier définit la façon d’organiser les données et les règles permettant à un logiciel de les lire. Certains) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 556.29 Tm (formats sont textuels et lisibles directement ; d’autres sont binaires et nécessitent un logiciel approprié. Un fichier mal) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 544.09 Tm (formé, incomplet ou ouvert avec un outil incompatible peut être illisible même si son extension semble correcte.) Tj ET
+0.043 0.090 0.188 rg
+42.00 516.09 122.71 20.60 re f
+0.820 0.870 0.920 RG
+42.00 516.09 122.71 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 525.09 Tm (Type) Tj ET
+0.043 0.090 0.188 rg
+164.71 516.09 219.85 20.60 re f
+0.820 0.870 0.920 RG
+164.71 516.09 219.85 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 169.21 525.09 Tm (Formats / extensions) Tj ET
+0.043 0.090 0.188 rg
+384.56 516.09 168.72 20.60 re f
+0.820 0.870 0.920 RG
+384.56 516.09 168.72 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 389.06 525.09 Tm (Usage typique) Tj ET
+0.950 0.970 0.985 rg
+42.00 485.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 485.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 504.49 Tm (Texte simple) Tj ET
+0.950 0.970 0.985 rg
+164.71 485.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 485.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 504.49 Tm (.txt) Tj ET
+0.950 0.970 0.985 rg
+384.56 485.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 485.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 504.49 Tm (Notes ou contenu sans mise en forme) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 494.89 Tm (riche.) Tj ET
+0.950 0.970 0.985 rg
+42.00 446.09 122.71 39.80 re f
+0.820 0.870 0.920 RG
+42.00 446.09 122.71 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 474.29 Tm (Données tabulaires) Tj ET
+0.950 0.970 0.985 rg
+164.71 446.09 219.85 39.80 re f
+0.820 0.870 0.920 RG
+164.71 446.09 219.85 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 474.29 Tm (.csv) Tj ET
+0.950 0.970 0.985 rg
+384.56 446.09 168.72 39.80 re f
+0.820 0.870 0.920 RG
+384.56 446.09 168.72 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 474.29 Tm (Valeurs organisées en lignes et colonnes) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 464.69 Tm (; séparateur et encodage doivent être) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 455.09 Tm (connus.) Tj ET
+0.950 0.970 0.985 rg
+42.00 415.89 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 415.89 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 434.49 Tm (Données structurées) Tj ET
+0.950 0.970 0.985 rg
+164.71 415.89 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 415.89 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 434.49 Tm (.json, .xml) Tj ET
+0.950 0.970 0.985 rg
+384.56 415.89 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 415.89 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 434.49 Tm (Échange de données entre applications) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 424.89 Tm (et services.) Tj ET
+0.950 0.970 0.985 rg
+42.00 385.69 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 385.69 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 404.29 Tm (Document mis en page) Tj ET
+0.950 0.970 0.985 rg
+164.71 385.69 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 385.69 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 404.29 Tm (.pdf) Tj ET
+0.950 0.970 0.985 rg
+384.56 385.69 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 385.69 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 404.29 Tm (Partage de documents dont la mise en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 394.69 Tm (page doit rester stable.) Tj ET
+0.950 0.970 0.985 rg
+42.00 355.49 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 355.49 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 374.09 Tm (Image) Tj ET
+0.950 0.970 0.985 rg
+164.71 355.49 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 355.49 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 374.09 Tm (.jpg / .jpeg, .png, .svg) Tj ET
+0.950 0.970 0.985 rg
+384.56 355.49 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 355.49 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 374.09 Tm (Photographie, image avec transparence,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 364.49 Tm (ou dessin vectoriel selon le format.) Tj ET
+0.950 0.970 0.985 rg
+42.00 315.69 122.71 39.80 re f
+0.820 0.870 0.920 RG
+42.00 315.69 122.71 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 343.89 Tm (Audio) Tj ET
+0.950 0.970 0.985 rg
+164.71 315.69 219.85 39.80 re f
+0.820 0.870 0.920 RG
+164.71 315.69 219.85 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 343.89 Tm (.mp3, .wav, .flac) Tj ET
+0.950 0.970 0.985 rg
+384.56 315.69 168.72 39.80 re f
+0.820 0.870 0.920 RG
+384.56 315.69 168.72 39.80 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 343.89 Tm (Audio compressé avec pertes, non) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 334.29 Tm (compressé ou compressé sans perte) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 324.69 Tm (selon le format.) Tj ET
+0.950 0.970 0.985 rg
+42.00 285.49 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 285.49 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 304.09 Tm (Vidéo / conteneur) Tj ET
+0.950 0.970 0.985 rg
+164.71 285.49 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 285.49 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 304.09 Tm (.mp4, .mkv) Tj ET
+0.950 0.970 0.985 rg
+384.56 285.49 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 285.49 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 304.09 Tm (Conteneur pouvant réunir pistes vidéo,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 294.49 Tm (audio, sous-titres et métadonnées.) Tj ET
+0.950 0.970 0.985 rg
+42.00 255.29 122.71 30.20 re f
+0.820 0.870 0.920 RG
+42.00 255.29 122.71 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 273.89 Tm (Archive) Tj ET
+0.950 0.970 0.985 rg
+164.71 255.29 219.85 30.20 re f
+0.820 0.870 0.920 RG
+164.71 255.29 219.85 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 169.21 273.89 Tm (.zip) Tj ET
+0.950 0.970 0.985 rg
+384.56 255.29 168.72 30.20 re f
+0.820 0.870 0.920 RG
+384.56 255.29 168.72 30.20 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 273.89 Tm (Regroupe un ou plusieurs fichiers et peut) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 389.06 264.29 Tm (les compresser.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 229.29 Tm (7.3 Compression avec ou sans perte) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 220.49 Tm (La compression réduit l’espace ou le débit nécessaire. Une compression sans perte permet de retrouver exactement les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 208.29 Tm (données originales après décompression \(ex. ZIP, PNG, FLAC\). Une compression avec perte réduit davantage la taille en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 196.09 Tm (supprimant des détails jugés moins perceptibles ; le résultat ne peut pas reconstituer exactement les données originales) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 183.89 Tm (\(ex. JPEG ou MP3 dans leurs usages courants\).) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 165.49 Tm (Conteneur et codec vidéo) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 152.69 Tm (MP4 désigne généralement un conteneur qui peut réunir des pistes vidéo et audio. Un codec, tel que H.264, décrit) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 140.49 Tm (comment une piste est encodée ou décodée. Changer le conteneur n’est donc pas toujours la même opération que) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 128.29 Tm (réencoder la vidéo.) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 9710 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (13) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 755.89 Tm (7.4 Encodage des caractères et fichiers texte) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 9.00 Tf 1 0 0 1 42.00 743.89 Tm (Lecture d’un fichier texte en UTF-8) Tj ET
+0.930 0.970 0.980 rg
+42.00 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+42.00 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 49.00 719.89 Tm (Fichier) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 49.00 705.89 Tm (Octets C3 A9) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 203.09 712.89 m 215.09 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 716.89 m 215.09 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 211.09 708.89 m 215.09 712.89 l S
+0.930 0.970 0.980 rg
+218.09 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+218.09 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 225.09 719.89 Tm (Décodeur UTF-8) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 225.09 705.89 Tm (Lit la séquence) Tj ET
+0.133 0.722 0.812 RG
+1.20 w 379.19 712.89 m 391.19 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 716.89 m 391.19 712.89 l S
+0.133 0.722 0.812 RG
+1.20 w 387.19 708.89 m 391.19 712.89 l S
+0.930 0.970 0.980 rg
+394.19 688.89 159.09 47.00 re f
+0.133 0.722 0.812 rg
+394.19 733.89 159.09 2.00 re f
+0.043 0.090 0.188 rg
+BT /F2 10.00 Tf 1 0 0 1 401.19 719.89 Tm (Texte) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.00 Tf 1 0 0 1 401.19 705.89 Tm (Affiche la lettre « é ») Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 672.09 Tm (Un fichier texte contient des octets qui doivent être interprétés avec le bon encodage, par exemple UTF-8. Un CSV peut) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 659.89 Tm (s’ouvrir de façon incorrecte si l’application attend un autre séparateur ou un encodage différent. Les systèmes peuvent) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 647.69 Tm (aussi utiliser des conventions différentes pour marquer la fin d’une ligne ; les outils modernes les gèrent souvent, mais) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 635.49 Tm (des logiciels anciens peuvent afficher des lignes collées ou des symboles inattendus.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 606.09 Tm (7.5 Métadonnées et intégrité) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 597.29 Tm (Les métadonnées décrivent un fichier : nom, taille, dates, auteur, dimensions ou informations de prise de vue, selon le) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 585.09 Tm (format. Certaines métadonnées peuvent révéler des renseignements personnels. Une somme de contrôle \(checksum\),) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 572.89 Tm (souvent calculée par une fonction de hachage, permet de comparer une empreinte calculée et de repérer des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 560.69 Tm (changements accidentels ; elle ne remplace pas une sauvegarde.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 531.29 Tm (7.6 Bonnes pratiques) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 522.39 Tm (- Utilisez des noms explicites et une organisation de dossiers cohérente.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 506.39 Tm (- Conservez une copie de sauvegarde des fichiers importants sur un support séparé ou un service fiable.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 490.39 Tm (- Vérifiez le format réel et la provenance d’un fichier inconnu ; une extension peut être trompeuse.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 474.39 Tm (- Choisissez un format adapté au besoin : édition, échange, archivage, taille ou qualité.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 458.39 Tm (- Pour les échanges multilingues, préférez un encodage clairement indiqué, souvent UTF-8.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.90 Tf 1 0 0 1 49.00 442.39 Tm (- Ne confondez pas compression, chiffrement et sauvegarde : ils répondent à des objectifs différents.) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 424.29 Tm (À retenir) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 411.49 Tm (L’extension aide à reconnaître un type de fichier, mais le format réel dépend de sa structure interne. Les formats avec) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 399.29 Tm (perte et sans perte n’offrent pas les mêmes garanties. Un nom de fichier, une compression ou une somme de contrôle ne) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 387.09 Tm (constituent pas à eux seuls une stratégie complète de protection.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.40 Tf 1 0 0 1 42.00 372.29 Tm (Références du chapitre : [8], [9].) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 354.69 Tm (Vérifiez votre compréhension) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 341.89 Tm (1. L’extension .jpg suffit-elle à prouver qu’un fichier est une image JPEG valide ? 2. Quelle différence entre une) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 329.69 Tm (compression sans perte et une compression avec perte ? 3. En quoi un fichier MP4 peut-il être différent d’un codec vidéo) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 317.49 Tm (?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 301.29 Tm (Synthèse · Révision active) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 266.89 Tm (Les notions à mémoriser) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 256.89 m 553.28 256.89 l S
+0.043 0.090 0.188 rg
+42.00 226.29 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 226.29 158.50 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 235.29 Tm (Notion) Tj ET
+0.043 0.090 0.188 rg
+200.50 226.29 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 226.29 352.78 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 205.00 235.29 Tm (Définition courte) Tj ET
+1.000 1.000 1.000 rg
+42.00 205.69 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 205.69 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 214.69 Tm (Système informatique) Tj ET
+1.000 1.000 1.000 rg
+200.50 205.69 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 205.69 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 214.69 Tm (Ensemble de matériel, logiciels, données et utilisateurs qui coopèrent.) Tj ET
+1.000 1.000 1.000 rg
+42.00 185.09 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 185.09 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 194.09 Tm (CPU) Tj ET
+1.000 1.000 1.000 rg
+200.50 185.09 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 185.09 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 194.09 Tm (Processeur qui interprète et exécute les instructions.) Tj ET
+1.000 1.000 1.000 rg
+42.00 164.49 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 164.49 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 173.49 Tm (RAM) Tj ET
+1.000 1.000 1.000 rg
+200.50 164.49 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 164.49 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 173.49 Tm (Mémoire de travail, généralement volatile.) Tj ET
+1.000 1.000 1.000 rg
+42.00 143.89 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 143.89 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 152.89 Tm (Stockage) Tj ET
+1.000 1.000 1.000 rg
+200.50 143.89 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 143.89 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 152.89 Tm (Support non volatil destiné à conserver programmes et fichiers.) Tj ET
+1.000 1.000 1.000 rg
+42.00 123.29 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 123.29 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 132.29 Tm (Cache) Tj ET
+1.000 1.000 1.000 rg
+200.50 123.29 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 123.29 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 132.29 Tm (Mémoire rapide qui conserve des données/instructions récemment utiles au processeur.) Tj ET
+1.000 1.000 1.000 rg
+42.00 102.69 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 102.69 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 111.69 Tm (Système binaire) Tj ET
+1.000 1.000 1.000 rg
+200.50 102.69 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 102.69 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 111.69 Tm (Numération en base 2, utilisant 0 et 1.) Tj ET
+1.000 1.000 1.000 rg
+42.00 82.09 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 82.09 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 91.09 Tm (Hexadécimal) Tj ET
+1.000 1.000 1.000 rg
+200.50 82.09 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 82.09 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 91.09 Tm (Numération en base 16, avec 0–9 et A–F ; un chiffre correspond à 4 bits.) Tj ET
+1.000 1.000 1.000 rg
+42.00 61.49 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 61.49 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 70.49 Tm (ASCII) Tj ET
+1.000 1.000 1.000 rg
+200.50 61.49 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 61.49 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 70.49 Tm (Standard historique de codage sur 7 bits, soit 128 valeurs.) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 8582 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (14) Tj ET
+0.043 0.090 0.188 rg
+42.00 757.29 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 757.29 158.50 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 46.50 766.29 Tm (Notion) Tj ET
+0.043 0.090 0.188 rg
+200.50 757.29 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 757.29 352.78 20.60 re S
+1.000 1.000 1.000 rg
+BT /F2 7.60 Tf 1 0 0 1 205.00 766.29 Tm (Définition courte) Tj ET
+0.950 0.970 0.985 rg
+42.00 736.69 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 736.69 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 745.69 Tm (Unicode) Tj ET
+0.950 0.970 0.985 rg
+200.50 736.69 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 736.69 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 745.69 Tm (Standard attribuant des points de code à un large répertoire de caractères.) Tj ET
+0.950 0.970 0.985 rg
+42.00 716.09 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 716.09 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 725.09 Tm (UTF-8 / UTF-16 / UTF-32) Tj ET
+0.950 0.970 0.985 rg
+200.50 716.09 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 716.09 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 725.09 Tm (Formes d’encodage permettant de représenter les points de code Unicode.) Tj ET
+0.950 0.970 0.985 rg
+42.00 695.49 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 695.49 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 704.49 Tm (Système d’exploitation) Tj ET
+0.950 0.970 0.985 rg
+200.50 695.49 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 695.49 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 704.49 Tm (Logiciel système qui gère les ressources et fournit des services aux applications.) Tj ET
+0.950 0.970 0.985 rg
+42.00 674.89 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 674.89 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 683.89 Tm (Processus) Tj ET
+0.950 0.970 0.985 rg
+200.50 674.89 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 674.89 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 683.89 Tm (Programme en cours d’exécution avec son état et ses ressources.) Tj ET
+0.950 0.970 0.985 rg
+42.00 654.29 158.50 20.60 re f
+0.820 0.870 0.920 RG
+42.00 654.29 158.50 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 46.50 663.29 Tm (Format de fichier) Tj ET
+0.950 0.970 0.985 rg
+200.50 654.29 352.78 20.60 re f
+0.820 0.870 0.920 RG
+200.50 654.29 352.78 20.60 re S
+0.090 0.150 0.230 rg
+BT /F1 7.60 Tf 1 0 0 1 205.00 663.29 Tm (Structure selon laquelle les données sont organisées et interprétées.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 628.29 Tm (Exercices de synthèse) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 619.49 Tm (1. Une personne saisit des notes dans une application. L’application calcule la moyenne puis l’enregistre. Identifiez une) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 607.29 Tm (entrée, un traitement, une sortie possible et un support de stockage possible.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 591.09 Tm (2. Associez chaque terme à sa fonction : CPU, RAM, SSD, écran. Fonctions : conserver durablement, traiter les) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 578.89 Tm (instructions, afficher une sortie, garder les données en cours d’utilisation.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 562.69 Tm (3. Convertissez 29 \(base 10\) en binaire, puis 100110 \(base 2\) en décimal.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 546.49 Tm (4. Convertissez 7B \(base 16\) en décimal et 11101010 \(base 2\) en hexadécimal.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 530.29 Tm (5. Un développeur écrit « é » dans un fichier enregistré en UTF-8. Pourquoi ne doit-il pas supposer que le caractère) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 518.09 Tm (occupe un seul octet ?) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 501.89 Tm (6. Expliquez en une phrase pourquoi Unicode et UTF-8 ne désignent pas la même chose.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 485.69 Tm (7. Donnez deux responsabilités du système d’exploitation et distinguez un programme d’un processus.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 469.49 Tm (8. Vrai ou faux ? « Un fichier nommé photo.jpg contient nécessairement une image JPEG valide. » Justifiez.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 453.29 Tm (9. Une vidéo est dans un conteneur MP4 et sa piste vidéo utilise un codec. Expliquez le rôle différent du conteneur et du) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 441.09 Tm (codec.) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 15.00 Tf 1 0 0 1 42.00 411.69 Tm (Corrigé expliqué) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 402.89 Tm (1. Entrée : les notes saisies. Traitement : calcul de la moyenne. Sortie : moyenne affichée. Stockage : SSD ou disque dur) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 390.69 Tm (\(par exemple, dans un fichier ou une base de données\).) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 374.49 Tm (2. CPU : traiter les instructions ; RAM : garder les données utilisées actuellement ; SSD : conserver durablement ; écran :) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 362.29 Tm (afficher une sortie.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 346.09 Tm (3. 29 \(base 10\) = 16 + 8 + 4 + 1 = 11101 \(base 2\) . Pour 100110 \(base 2\) : 32 + 4 + 2 = 38 \(base 10\) .) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 329.89 Tm (4. 7B \(base 16\) = 7×16 + 11 = 123 \(base 10\) . 11101010 \(base 2\) -> 1110 1010 -> EA \(base 16\) .) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 313.69 Tm (5. UTF-8 utilise entre un et quatre octets par point de code ; le « é » précomposé U+00E9 est encodé sur deux octets, C3) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 301.49 Tm (A9.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 285.29 Tm (6. Unicode définit un répertoire et des points de code ; UTF-8 est une méthode pour encoder ces points de code en) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 273.09 Tm (octets.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 256.89 Tm (7. Exemples : gestion des processus et de la mémoire, gestion des fichiers ou des périphériques. Un programme est) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 244.69 Tm (stocké comme instructions ; un processus est une instance en cours d’exécution.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 228.49 Tm (8. Faux. L’extension est une indication de nom ; le contenu peut être invalide ou appartenir à un autre format.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 212.29 Tm (9. Le conteneur rassemble des pistes et des métadonnées ; le codec définit la manière dont une piste est encodée et) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 200.09 Tm (décodée.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 183.89 Tm (Sources et références) Tj ET
+0.043 0.090 0.188 rg
+BT /F2 24.00 Tf 1 0 0 1 42.00 149.49 Tm (Références documentaires) Tj ET
+0.133 0.722 0.812 RG
+1.70 w 42.00 139.49 m 553.28 139.49 l S
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 120.69 Tm (Les explications de cette partie ont été rédigées et reformulées pour la préparation au concours. Les sites ci-dessous) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 108.49 Tm (servent de références pour approfondir les notions.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 92.99 Tm ([1] OpenStax — Introduction to Computer Science, 5.1 « Computer Systems Organization ». Présentation du processeur, de la) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 82.39 Tm (mémoire, du stockage, des entrées/sorties et du chargement des programmes.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 71.79 Tm (https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 4941 >>
+stream
+0.133 0.722 0.812 rg
+0.00 837.89 595.28 4.00 re f
+0.043 0.090 0.188 rg
+BT /F2 7.00 Tf 1 0 0 1 42.00 818.89 Tm (MEF 2026 • GUIDE COMPLET DE PRÉPARATION) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 6.40 Tf 1 0 0 1 333.00 819.49 Tm (PARTIE 02 — FONDAMENTAUX DE L’INFORMATIQUE) Tj ET
+0.120 0.200 0.310 RG
+0.45 w 42.00 803.89 m 553.28 803.89 l S
+0.120 0.200 0.310 RG
+0.45 w 42.00 35.00 m 553.28 35.00 l S
+0.390 0.460 0.550 rg
+BT /F1 6.70 Tf 1 0 0 1 42.00 20.30 Tm (SUPPORT PÉDAGOGIQUE INDÉPENDANT · ÉDITION 2026) Tj ET
+0.390 0.460 0.550 rg
+BT /F2 7.00 Tf 1 0 0 1 544.28 20.00 Tm (15) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 769.79 Tm ([2] OpenStax — Introduction to Computer Science, 5.3 « Machine-Level Information Representation ». Représentation binaire des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 759.19 Tm (nombres et principes du codage des caractères.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 748.59 Tm (https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 733.99 Tm ([3] OpenStax — Introduction to Computer Science, 6.2 « Fundamental OS Concepts ». Concepts fondamentaux des systèmes) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 723.39 Tm (d’exploitation. https://openstax.org/books/introduction-computer-science/pages/6-2-fundamental-os-concepts) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 708.79 Tm ([4] Unicode Consortium — Technical Introduction. Points de code et formes d’encodage Unicode, dont UTF-8, UTF-16 et UTF-32.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 698.19 Tm (https://www.unicode.org/standard/principles.html) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 683.59 Tm ([5] Unicode Consortium — FAQ: UTF-8, UTF-16, UTF-32 & BOM. Longueurs des encodages, compatibilité ASCII de UTF-8 et choix) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 672.99 Tm (d’encodage. https://www.unicode.org/faq/utf_bom.html) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 658.39 Tm ([6] IETF — RFC 20, « ASCII format for Network Interchange ». Référence historique décrivant l’ASCII standard sur 7 bits.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 647.79 Tm (https://datatracker.ietf.org/doc/html/rfc20) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 633.19 Tm ([7] IBM — Central Processing Unit \(CPU\) et Primary Storage. Notions de processeur, registres, cache et mémoire primaire.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 622.59 Tm (https://www.ibm.com/think/topics/central-processing-unit https://www.ibm.com/think/topics/primary-storage) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 607.99 Tm ([8] Microsoft Learn — Naming Files, Paths, and Namespaces. Notions de fichier, répertoire, nom, extension et chemin sous) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 597.39 Tm (Windows. https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 582.79 Tm ([9] Library of Congress — Recommended Formats Statement. Exemples de formats numériques et critères de conservation des) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 572.19 Tm (documents. https://www.loc.gov/preservation/resources/rfs/format-pref-summary.html) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 557.59 Tm ([10] Microsoft Learn — Virtual Address Spaces. Espaces d’adresses virtuels et mécanismes de pagination dans Windows.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 546.99 Tm (https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/virtual-address-spaces) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 532.39 Tm ([11] Open Source Initiative — The Open Source Definition. Critères généraux liés aux licences de logiciels open source.) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.10 Tf 1 0 0 1 42.00 521.79 Tm (https://opensource.org/osd) Tj ET
+0.080 0.480 0.560 rg
+BT /F2 11.00 Tf 1 0 0 1 42.00 504.29 Tm (Avertissement pédagogique) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 491.49 Tm (Ce document est un support pédagogique indépendant. Il n’est pas une publication officielle du Ministère de l’Économie,) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 479.29 Tm (des Finances et de la Performance publique. Les explications techniques sont destinées à la révision et peuvent) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 467.09 Tm (simplifier certains détails d’implémentation. En cas de contradiction avec une norme, une documentation de référence ou) Tj ET
+0.090 0.150 0.230 rg
+BT /F1 8.80 Tf 1 0 0 1 42.00 454.89 Tm (un programme officiel, consultez la source primaire.) Tj ET
+0.390 0.460 0.550 rg
+BT /F1 7.60 Tf 1 0 0 1 42.00 439.89 Tm (Liens consultés le 18 novembre 2026. Les adresses et contenus des sites peuvent évoluer.) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000219 00000 n 
+0000000316 00000 n 
+0000000418 00000 n 
+0000004282 00000 n 
+0000004424 00000 n 
+0000012069 00000 n 
+0000012211 00000 n 
+0000024010 00000 n 
+0000024153 00000 n 
+0000033388 00000 n 
+0000033532 00000 n 
+0000044115 00000 n 
+0000044259 00000 n 
+0000055174 00000 n 
+0000055318 00000 n 
+0000065610 00000 n 
+0000065754 00000 n 
+0000078037 00000 n 
+0000078181 00000 n 
+0000091084 00000 n 
+0000091228 00000 n 
+0000100648 00000 n 
+0000100792 00000 n 
+0000111054 00000 n 
+0000111198 00000 n 
+0000121509 00000 n 
+0000121653 00000 n 
+0000131416 00000 n 
+0000131560 00000 n 
+0000140195 00000 n 
+0000140339 00000 n 
+0000145333 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+145477
+%%EOF
